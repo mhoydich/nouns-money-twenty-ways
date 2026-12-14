@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e0d12" />
+  <title>Nouns Money — Twenty Ways to Be Rich (R01–R20) · CC0</title>
+  <meta name="description" content="Twenty original Nouns Money posters across twenty archival art styles, each paired with one complete Noun from official CC0 traits. Free to keep, print, or pass along." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nouns Money — Twenty Ways to Be Rich" />
+  <meta property="og:description" content="20 original posters × 20 museum art traditions × 20 unique CC0 whole Nouns. Art note, no cash value, CC0." />
+  <meta property="og:image" content="./social.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root {
+      --bg: #0d0c11;
+      --bg-2: #16141d;
+      --card: #191620;
+      --border: rgba(230, 190, 106, 0.22);
+      --border-soft: rgba(246, 239, 224, 0.09);
+      --fg: #f6efe0;
+      --muted: #b8ac95;
+      --accent: #e6be6a;
+      --accent-2: #c9922c;
+      --accent-fg: #141008;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; min-height: 100%;
+      background: radial-gradient(120% 60% at 50% 0%, #201b2a 0%, var(--bg) 52%);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap {
+      width: min(1160px, 100%);
+      margin: 0 auto;
+      padding: max(12px, env(safe-area-inset-top)) 14px max(28px, env(safe-area-inset-bottom));
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 6px 2px;
+    }
+    .nav-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .back-link {
+      color: var(--muted); text-decoration: none; font-size: 12.5px; font-weight: 600;
+      white-space: nowrap;
+    }
+    .back-link:hover { color: var(--fg); }
+    .pill {
+      font-family: ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.08em;
+      padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--border); color: var(--accent);
+      background: rgba(230, 190, 106, 0.08);
+    }
+    .nav-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .btn {
+      appearance: none; border: 1px solid var(--border); border-radius: 10px;
+      background: rgba(255,255,255,0.05); color: var(--fg); text-decoration: none;
+      padding: 7px 11px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      transition: background .16s ease, transform .14s ease;
+    }
+    .btn:hover { background: rgba(255,255,255,0.11); }
+    .btn:active { transform: scale(0.98); }
+    .btn.primary {
+      background: linear-gradient(180deg, var(--accent), var(--accent-2));
+      color: var(--accent-fg); border-color: transparent;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, rgba(32, 28, 42, 0.9), rgba(20, 18, 26, 0.92));
+      border: 1px solid var(--border); border-radius: 20px;
+      padding: 18px 18px 16px;
+      display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 18px 46px rgba(0,0,0,0.42);
+    }
+    .hero-top {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px;
+    }
+    .kicker {
+      font-family: ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.14em;
+      color: var(--accent); text-transform: uppercase;
+    }
+    h1 {
+      margin: 4px 0 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(24px, 5vw, 38px); font-weight: 400; line-height: 1.08;
+      letter-spacing: -0.01em; color: var(--fg);
+    }
+    h1 em { font-style: italic; color: var(--accent); }
+    .lede {
+      margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); max-width: 68ch;
+    }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 2px; }
+
+    .filters {
+      display: flex; gap: 6px; overflow-x: auto; padding: 2px 1px 4px;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    }
+    .filters::-webkit-scrollbar { display: none; }
+    .chip {
+      appearance: none; border: 1px solid var(--border-soft); border-radius: 999px;
+      background: rgba(255,255,255,0.035); color: var(--muted);
+      padding: 7px 12px; font-size: 11.5px; font-weight: 600; cursor: pointer;
+      white-space: nowrap; transition: all .16s ease;
+    }
+    .chip:hover { color: var(--fg); border-color: var(--border); }
+    .chip.is-on {
+      background: rgba(230, 190, 106, 0.14);
+      border-color: var(--accent); color: var(--fg);
+    }
+    .chip span {
+      opacity: 0.7; font-family: ui-monospace, monospace; font-size: 10.5px; margin-left: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
+    }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
+    }
+    .card {
+      appearance: none; border: 1px solid var(--border-soft); border-radius: 15px;
+      background: var(--card); padding: 0; overflow: hidden; text-align: left;
+      cursor: pointer; color: var(--fg);
+      display: flex; flex-direction: column;
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px); border-color: var(--border);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    }
+    .thumb-wrap {
+      width: 100%; aspect-ratio: 4 / 5; background: #141219; overflow: hidden;
+    }
+    .thumb-wrap img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .meta {
+      padding: 9px 10px 10px; display: flex; flex-direction: column; gap: 3px;
+    }
+    .meta-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      font-family: ui-monospace, monospace; font-size: 10px; color: var(--accent);
+    }
+    .meta-title {
+      font-family: Georgia, "Times New Roman", serif; font-size: 13.5px; font-weight: 700;
+      color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .meta-style {
+      font-size: 10.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+
+    dialog.modal {
+      width: min(860px, calc(100vw - 18px)); max-height: 94vh;
+      border: 1px solid var(--border); border-radius: 20px;
+      background: var(--bg-2); color: var(--fg); padding: 0; overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0,0,0,0.8);
+    }
+    dialog.modal::backdrop { background: rgba(6, 5, 10, 0.84); backdrop-filter: blur(8px); }
+    .modal-shell {
+      display: grid; grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto;
+    }
+    @media (min-width: 740px) {
+      .modal-shell { grid-template-columns: 1.15fr 0.85fr; }
+    }
+    .modal-art {
+      background: #0b0a0f; padding: 12px; display: flex; align-items: center; justify-content: center;
+    }
+    .modal-art img {
+      width: 100%; max-height: 76vh; object-fit: contain; border-radius: 10px; display: block;
+      box-shadow: 0 10px 32px rgba(0,0,0,0.55);
+    }
+    .modal-info {
+      padding: 14px 16px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    }
+    .m-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      border-bottom: 1px solid var(--border-soft); padding-bottom: 10px;
+      font-family: ui-monospace, monospace; font-size: 11px; color: var(--accent);
+    }
+    .m-title {
+      margin: 4px 0 6px; font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 400;
+    }
+    .m-sub { font-size: 12px; color: var(--accent); font-family: ui-monospace, monospace; letter-spacing: 0.05em; }
+    .m-copy { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--fg); opacity: 0.92; font-style: italic; }
+    .m-traits {
+      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border-soft);
+      font-family: ui-monospace, monospace; font-size: 10.5px; line-height: 1.6; color: var(--muted);
+    }
+    .m-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+    .m-nav {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding-top: 10px; border-top: 1px solid var(--border-soft);
+    }
+
+    footer {
+      text-align: center; font-size: 11.5px; color: var(--muted);
+      padding: 10px 6px 4px; line-height: 1.6;
+    }
+    footer a { color: var(--fg); text-underline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="topbar" aria-label="Nouns Money">
+      <div class="nav-left">
+        <a class="back-link" href="https://nouns-money-fortune-press.mhoydich.workers.dev/">← Prosperity Press</a>
+        <span class="pill">20 POSTERS · CC0</span>
+      </div>
+      <div class="nav-actions">
+        <button id="shuffleBtn" class="btn primary" type="button">✦ Shuffle</button>
+        <a class="btn" href="./posters.pdf" target="_blank" rel="noopener">PDF ↓</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="kicker">Nouns Money · 2027 World Archive Edition</div>
+          <h1>Twenty Ways to Be <em>Rich.</em></h1>
+        </div>
+        <div class="hero-links">
+          <a class="btn" href="./posters.pdf" target="_blank" rel="noopener">↓ Print All 20 (8×10 PDF)</a>
+          <a class="btn" href="./manifest.json" download="twenty-ways-manifest.json">Manifest ↓</a>
+          <a class="btn" href="https://pointcast.xyz/chain/posters/" target="_blank" rel="noopener">Chain Posters ↗</a>
+        </div>
+      </div>
+      <p class="lede">Twenty fresh posters across twenty distinct archival traditions — Kyoto shin-hanga woodblock, 1958 Tokyo jazz sleeves, Swiss horology, Oaxaca Talavera, 1938 WPA silkscreen, Flemish oil, and 2027 optical crystal — each paired with one unique complete Noun from official CC0 traits. Art note, no cash value, CC0.</p>
+    </section>
+
+    <div id="filters" class="filters" role="tablist" aria-label="Filter by collection"></div>
+    <section id="grid" class="grid" aria-label="Twenty Posters"></section>
+
+    <footer>
+      <strong>Good for Nothing</strong> is the founding collection. The other seven are concepts. Every poster pairs original <a href="https://nouns.wtf" target="_blank" rel="noopener">CC0 Nouns</a> traits with bespoke archival artwork. Free to keep, print, or give away — art note, no cash value, CC0 · mh.
+    </footer>
+  </main>
+
+  <dialog id="modal" class="modal" aria-labelledby="mTitle">
+    <div class="modal-shell">
+      <div class="modal-art"><img id="mImg" alt="" /></div>
+      <div class="modal-info">
+        <div>
+          <div class="m-bar">
+            <span id="mSlug">R01 · 01 OF 20</span>
+            <button id="mClose" class="btn" type="button">Close ×</button>
+          </div>
+          <div id="mStyle" class="m-sub" style="margin-top:10px"></div>
+          <h2 id="mTitle" class="m-title"></h2>
+          <div id="mCol" style="font-size:12.5px;color:var(--muted)"></div>
+          <p id="mCopy" class="m-copy"></p>
+          <div id="mTraits" class="m-traits"></div>
+          <div class="m-actions">
+            <a id="mSave" class="btn primary" download>Save Full PNG ↓</a>
+            <button id="mShare" class="btn" type="button">Copy Link</button>
+            <button id="mRand" class="btn" type="button">✦ Random</button>
+          </div>
+        </div>
+        <div class="m-nav">
+          <button id="mPrev" class="btn" type="button">← Prev</button>
+          <button id="mNext" class="btn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+  (() => {
+    const $ = id => document.getElementById(id);
+    let items = [], filtered = [], activeCol = 'All', currentIdx = 0;
+    let audioCtx = null;
+
+    function chime(freq = 587.33) {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        [1, 2].forEach((m, i) => {
+          const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+          o.type = 'sine'; o.frequency.setValueAtTime(freq * m, now);
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(i === 0 ? 0.09 : 0.03, now + 0.01);
+          g.gain.exponentialRampToValueAtTime(0.0005, now + 0.36);
+          o.connect(g); g.connect(audioCtx.destination);
+          o.start(now); o.stop(now + 0.38);
+        });
+      } catch (_) {}
+    }
+
+    function renderFilters() {
+      const counts = new Map([['All', items.length]]);
+      items.forEach(it => counts.set(it.collection, (counts.get(it.collection) || 0) + 1));
+      const wrap = $('filters');
+      wrap.replaceChildren();
+      for (const [col, n] of counts) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip' + (col === activeCol ? ' is-on' : '');
+        b.innerHTML = `${col}<span>${n}</span>`;
+        b.onclick = () => {
+          activeCol = col;
+          renderFilters();
+          renderGrid();
+          chime(440);
+        };
+        wrap.appendChild(b);
+      }
+    }
+
+    function renderGrid() {
+      filtered = activeCol === 'All' ? items : items.filter(it => it.collection === activeCol);
+      const grid = $('grid');
+      grid.replaceChildren();
+      filtered.forEach((it, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'card';
+        btn.innerHTML = `
+          <div class="thumb-wrap">
+            <img src="./thumb/${it.id}.webp" alt="${it.title.replaceAll('"', '&quot;')}" width="576" height="720" loading="${idx < 6 ? 'eager' : 'lazy'}" decoding="async" />
+          </div>
+          <div class="meta">
+            <div class="meta-top"><span>${it.id}</span><span>${it.collection}</span></div>
+            <div class="meta-title">${it.title}</div>
+            <div class="meta-style">${it.style || 'Archival Print'}</div>
+          </div>`;
+        btn.onclick = () => openModal(it, true);
+        grid.appendChild(btn);
+      });
+    }
+
+    function openModal(item, pushHash = false) {
+      currentIdx = filtered.findIndex(x => x.id === item.id);
+      if (currentIdx < 0) {
+        activeCol = 'All'; renderFilters(); renderGrid();
+        currentIdx = filtered.findIndex(x => x.id === item.id);
+      }
+      const pos = items.findIndex(x => x.id === item.id) + 1;
+      $('mSlug').textContent = `${item.id}  ·  ${String(pos).padStart(2, '0')} OF ${items.length}`;
+      $('mStyle').textContent = (item.style || 'Archival Print').toUpperCase();
+      $('mTitle').textContent = item.title;
+      $('mCol').textContent = `${item.collection} · ${item.collectionStatus === 'founding' ? 'Founding collection' : 'Concept'} · 1080 × 1350 PNG`;
+      $('mCopy').textContent = (item.copy || []).join(' ');
+      $('mTraits').textContent = 'CC0 NOUN TRAITS · ' + (item.traits || []).join(' · ');
+      const img = $('mImg');
+      img.src = `./thumb/${item.id}.webp`;
+      img.alt = item.alt || item.title;
+      // Upgrade seamlessly to full 1080x1350 PNG
+      const hi = new Image();
+      hi.onload = () => { if (filtered[currentIdx]?.id === item.id) img.src = hi.src; };
+      hi.src = `./${item.path}`;
+      const save = $('mSave');
+      save.href = `./${item.path}`;
+      save.download = `Nouns-Money-Twenty-Ways-${item.id}.png`;
+      $('mShare').textContent = 'Copy Link';
+      if (pushHash) history.replaceState(null, '', '#' + item.id);
+      const dlg = $('modal');
+      if (!dlg.open) dlg.showModal();
+      chime(523.25 + (pos % 6) * 55);
+    }
+
+    function step(dir) {
+      if (!filtered.length) return;
+      const next = filtered[(currentIdx + filtered.length + dir) % filtered.length];
+      openModal(next, true);
+    }
+
+    function pickRandom() {
+      if (!items.length) return;
+      const pool = items.filter(it => !filtered[currentIdx] || it.id !== filtered[currentIdx].id);
+      const pick = pool[Math.floor(Math.random() * pool.length)] || items[0];
+      openModal(pick, true);
+    }
+
+    $('shuffleBtn').onclick = pickRandom;
+    $('mRand').onclick = pickRandom;
+    $('mPrev').onclick = () => step(-1);
+    $('mNext').onclick = () => step(1);
+    $('mClose').onclick = () => { $('modal').close(); history.replaceState(null, '', location.pathname); };
+    $('modal').addEventListener('click', e => { if (e.target === e.currentTarget) $('mClose').click(); });
+    $('modal').addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
+    });
+    $('mShare').onclick = async () => {
+      try { await navigator.clipboard.writeText(location.href); $('mShare').textContent = 'Copied ✓'; }
+      catch (_) { window.prompt('Copy poster link', location.href); }
+    };
+
+    fetch('./manifest.json')
+      .then(r => r.json())
+      .then(data => {
+        items = data.items || [];
+        renderFilters();
+        renderGrid();
+        const h = (location.hash || '').replace(/^#/, '').toUpperCase();
+        if (h) {
+          const hit = items.find(it => it.id === h);
+          if (hit) openModal(hit, false);
+        }
+      });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,540 @@
+{
+  "schema": "pointcast.art-collection/v1",
+  "title": "Nouns Money — Twenty Ways to Be Rich",
+  "url": "https://pointcast.xyz/chain/posters/?edition=twenty-ways",
+  "license": "CC0-1.0",
+  "notice": "Art note, no cash value, CC0.",
+  "description": "Twenty original Nouns Money posters spanning twenty distinct archival art traditions—from Kyoto shin-hanga woodblock and 1958 Tokyo jazz sleeves to Swiss horology, Oaxaca Talavera, 1938 WPA silkscreen, and 2027 optical crystal—each paired with one unique complete Noun built from official CC0 traits. Good for Nothing is the founding collection. The other seven are concepts.",
+  "source": "https://github.com/nounsDAO/nouns-monorepo/blob/ea52c35ddaffec148d05e4688f5ea6e9e76fee2f/packages/nouns-assets/src/image-data.json",
+  "sourceSHA256": "a03f22b7838b35fdf0332617c9b8e2b032eb26cf1632afbefb200fec64c4bc20",
+  "prints": [
+    {
+      "path": "posters.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 4700824,
+      "sha256": "d099ca3dba784bf0891f8d80c2ab74cbf872dcb6ecb1060e916df5802f0c27cb"
+    }
+  ],
+  "items": [
+    {
+      "id": "R01",
+      "title": "Morning light is free.",
+      "collection": "Good for Nothing",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "founding",
+      "style": "Kyoto Shin-Hanga Woodblock",
+      "path": "art/R01.png",
+      "bytes": 1785351,
+      "sha256": "3ea7aead52352f97e14519a9e3e2989d5c1ca4224c4b03aa1ebf6d9757c6f6b8",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-gold",
+        "accessory-cow",
+        "head-mug",
+        "glasses-square-honey"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Sunlit Kyoto cedar tea house veranda woodblock print with a steaming celadon matcha bowl on tatami overlooking a moss garden.",
+      "copy": [
+        "Cedar veranda, warm matcha, maple shadows on shoji.",
+        "The richest hour of the day arrives before the market opens."
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "Keep the change.",
+      "collection": "Small Change",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "1958 Tokyo Jazz Sleeve",
+      "path": "art/R02.png",
+      "bytes": 2077950,
+      "sha256": "f75a45369615f4721667d499fb612fa4c48b9c3c4805a9285a79805b7c717d7d",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-blue-sky",
+        "accessory-txt-dao-black",
+        "head-coffeebean",
+        "glasses-square-red"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1958 Tokyo jazz kissa print in cobalt and marigold showing a brass trumpet, 12-inch vinyl record, and steaming espresso cup.",
+      "copy": [
+        "One slow record, one hot cup, one coin left by the saucer.",
+        "Good rhythm circulates faster than cash."
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "Pass the bread.",
+      "collection": "People Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Provençal Gouache",
+      "path": "art/R03.png",
+      "bytes": 1689447,
+      "sha256": "5a94350c6fad211e6794a804a907caf29947482eb4088b336acdca2b4728376e",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-orange-yellow",
+        "accessory-heart",
+        "head-chefhat",
+        "glasses-square-pink-purple-multi"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Provençal gouache still life of crusty sourdough bread, halved purple figs, golden olive oil, and an olive branch on a sunlit wood table.",
+      "copy": [
+        "Warm crust, purple figs, green oil poured without measuring.",
+        "Nothing compounds like an unhurried table."
+      ]
+    },
+    {
+      "id": "R04",
+      "title": "Quietly compounding.",
+      "collection": "Tomorrow Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Archival Print",
+      "path": "art/R04.png",
+      "bytes": 2211209,
+      "sha256": "ad5602a529763d980aed1f56439d7f38846e6f624f1c7badddfe0f0a7db52a8f",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-grayscale-8",
+        "accessory-none",
+        "head-rosebud",
+        "glasses-square-grey-light"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1925 Art Deco emerald ironwork and brass conservatory dome filled with sunlit tropical palms and bird-of-paradise flowers.",
+      "copy": [
+        "Glass arches, warm ironwork, roots drinking in silence.",
+        "Every green house is a vault that only grows."
+      ]
+    },
+    {
+      "id": "R05",
+      "title": "Built to outlast.",
+      "collection": "Machine Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Swiss Horology Plate",
+      "path": "art/R05.png",
+      "bytes": 1603883,
+      "sha256": "ab0e1928c15ec47162a8525c040f695d4ded716cc052ba8881117f2e20c5df29",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-peachy-a",
+        "accessory-rainbow-steps",
+        "head-watch",
+        "glasses-square-blue"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Swiss Bauhaus exploded horology drawing of a gold and blued-steel mechanical watch escapement with ruby bearings on cream rag paper.",
+      "copy": [
+        "Blued steel hairspring, brass bridge, ruby jewel bearing.",
+        "Honest mechanisms keep steady time for the next century."
+      ]
+    },
+    {
+      "id": "R06",
+      "title": "Not on the menu.",
+      "collection": "Not for Sale",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Amalfi Citrus Lithograph",
+      "path": "art/R06.png",
+      "bytes": 1896467,
+      "sha256": "b08b066d99787c78e4f86603960a4706d569aa379cd873f05fd4c9aa286df941",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-teal-light",
+        "accessory-tie-purple-on-white",
+        "head-pineapple",
+        "glasses-square-orange"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1930s Italian Amalfi coast citrus lithograph of bright yellow lemons overhanging a cerulean Mediterranean harbor and cliffside village.",
+      "copy": [
+        "Lemons heavy on the branch above a bright blue bay.",
+        "The best things in summer cannot be ordered in advance."
+      ]
+    },
+    {
+      "id": "R07",
+      "title": "Leave your phone.",
+      "collection": "The Offline Club",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "California Coastal Oil",
+      "path": "art/R07.png",
+      "bytes": 1793026,
+      "sha256": "234c5c1c2ee309a7d52fc68ab8939088806dffec737282bcf02c8c777f76ce41",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-cold",
+        "accessory-none",
+        "head-wave",
+        "glasses-square-black-rgb"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Impasto oil painting of a quiet wooden pier stretching into glassy indigo Pacific swells under a warm apricot twilight sky.",
+      "copy": [
+        "Salt mist on cedar pilings, apricot sky turning indigo.",
+        "No notification has ever improved a Pacific tide."
+      ]
+    },
+    {
+      "id": "R08",
+      "title": "Folded with care.",
+      "collection": "The Chain Letter",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "French Marbled Endpaper",
+      "path": "art/R08.png",
+      "bytes": 2091211,
+      "sha256": "5432f34a4a8111a8a29963c79a09a4a3af5cfa4064602481530c055fc488310f",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-green",
+        "accessory-lines-45-greens",
+        "head-index-card",
+        "glasses-square-teal"
+      ],
+      "background": "#e1d7d5",
+      "alt": "19th-century French hand-combed turquoise, terracotta, and gold marbled paper beneath a cotton envelope sealed with crimson wax.",
+      "copy": [
+        "Hand-combed turquoise marble, cotton rag, warm crimson wax.",
+        "A letter worth sending is worth holding in both hands."
+      ]
+    },
+    {
+      "id": "R09",
+      "title": "Rich in time.",
+      "collection": "Good for Nothing",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "founding",
+      "style": "Renaissance Brass Orrery",
+      "path": "art/R09.png",
+      "bytes": 2087275,
+      "sha256": "e37cf9ee3184bc691feb524ba64dab91ea7976e7c0d7d7a88427084f50f10e7c",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-hotbrown",
+        "accessory-heart",
+        "head-moon",
+        "glasses-square-green-blue-multi"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Renaissance hand-tinted vellum engraving of an ornate gilded brass astronomical orrery with sun, crescent moon, and stars on indigo.",
+      "copy": [
+        "Gilded rings turning gently across a lapis lazuli sky.",
+        "Plenty of daylight left for whatever matters most."
+      ]
+    },
+    {
+      "id": "R10",
+      "title": "Room at the table.",
+      "collection": "People Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Oaxaca Talavera Mosaic",
+      "path": "art/R10.png",
+      "bytes": 2366339,
+      "sha256": "4b9d28db552ba2082b8cf8ea0a28d2b9b448f4116f112d2db89543b02ba77c62",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-teal",
+        "accessory-wet-money",
+        "head-taco-classic",
+        "glasses-square-magenta"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Vibrant hand-painted Mexican Talavera ceramic tile mosaic with cobalt blue rings, marigold flowers, and a warm smiling sun medallion.",
+      "copy": [
+        "Cobalt glaze, marigold petals, kiln-fired sun in the courtyard.",
+        "Pull up another chair — there is always enough."
+      ]
+    },
+    {
+      "id": "R11",
+      "title": "Small town gold.",
+      "collection": "Small Change",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "1938 WPA Silkscreen",
+      "path": "art/R11.png",
+      "bytes": 1602260,
+      "sha256": "66de3060250a0b4355c5e2fad56af56ad8bd11aa4815805e2feaf79b74f1cd5c",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-darkbrown",
+        "accessory-none",
+        "head-mountain-snowcap",
+        "glasses-square-smoke"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1938 American WPA National Park silkscreen of sunlit red-ochre canyon cliffs, sage pine trees, and a winding turquoise river.",
+      "copy": [
+        "Red canyon walls, pine needles, cold river bending east.",
+        "Public land was the original common treasury."
+      ]
+    },
+    {
+      "id": "R12",
+      "title": "Soft power.",
+      "collection": "Not for Sale",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Flemish Oil Still Life",
+      "path": "art/R12.png",
+      "bytes": 1534332,
+      "sha256": "3bca019be99cf5da82e6a798b062751bf202cd3a2bb91d350003a1a8a630b340",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-orange",
+        "accessory-tie-purple-on-white",
+        "head-queencrown",
+        "glasses-square-yellow-orange-multi"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Dutch Golden Age oil still life of an iridescent oyster shell holding a luminous pearl beside blush pink peonies on dark moss velvet.",
+      "copy": [
+        "A grain of sand given patience, nacre, and quiet water.",
+        "True luxury never raises its voice."
+      ]
+    },
+    {
+      "id": "R13",
+      "title": "Good machinery.",
+      "collection": "Machine Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "1962 Milanese Modernist",
+      "path": "art/R13.png",
+      "bytes": 1639299,
+      "sha256": "a2ed75f9f01ad0be2436c2221ceaf5cc2fd7f3719a41389833431005b1b7fea4",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-bluegrey",
+        "accessory-rainbow-steps",
+        "head-calculator",
+        "glasses-square-blue-med-saturated"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1962 Italian Milanese modernist graphic print of interlocking coral-red, mustard-gold, ivory, and charcoal geometric key circles.",
+      "copy": [
+        "Coral keys, mustard lines, crisp ink striking cotton bond.",
+        "Tools made with joy make joyful work."
+      ]
+    },
+    {
+      "id": "R14",
+      "title": "Send it onward.",
+      "collection": "The Chain Letter",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "1928 Airmail Copperplate",
+      "path": "art/R14.png",
+      "bytes": 1813073,
+      "sha256": "1e147d6ec6cc1bf10b563d68e85c272e19d2b178682d48af36cd1dd53e81fdd6",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-redpinkish",
+        "accessory-heart",
+        "head-plane",
+        "glasses-square-guava"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1928 vintage engraved airmail postage stamp featuring a silver biplane soaring over cumulus clouds and alpine peaks with red-and-blue stripes.",
+      "copy": [
+        "Perforated rag border, silver wingtips above the cloud deck.",
+        "Good fortune only works when it keeps moving."
+      ]
+    },
+    {
+      "id": "R15",
+      "title": "Unreachable till Monday.",
+      "collection": "The Offline Club",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Nordic Aurora Linocut",
+      "path": "art/R15.png",
+      "bytes": 2018919,
+      "sha256": "0317a865cc3d909bcb76e52b0390d65768037dcb106d1d3f03a16adb2e5060e0",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-rust",
+        "accessory-tie-purple-on-white",
+        "head-snowglobe",
+        "glasses-square-frog-green"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Nordic hand-carved woodblock print of a warm-lit snow-dusted timber cabin beside a frozen lake beneath emerald and gold northern lights.",
+      "copy": [
+        "Woodsmoke curling up into emerald ribbons over frozen pine.",
+        "The signal is weak here, and the company is strong."
+      ]
+    },
+    {
+      "id": "R16",
+      "title": "Future heirloom.",
+      "collection": "Tomorrow Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "2027 Optical Glass",
+      "path": "art/R16.png",
+      "bytes": 1397381,
+      "sha256": "350eda4a1ccf801a75ccf9820cd6445000e03764e60126523db9a27ad850b596",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-bege-crt",
+        "accessory-none",
+        "head-diamond-blue",
+        "glasses-square-black-eyes-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Minimalist photograph of a precision hand-cut smoked and clear octagonal crystal prism casting subtle rainbow caustics on warm plaster.",
+      "copy": [
+        "Smoked crystal catching afternoon sun across quiet plaster.",
+        "Make something calm enough to belong in 2027 and 2097."
+      ]
+    },
+    {
+      "id": "R17",
+      "title": "Paid in sunsets.",
+      "collection": "Good for Nothing",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "founding",
+      "style": "1965 Palm Springs Gouache",
+      "path": "art/R17.png",
+      "bytes": 1662107,
+      "sha256": "ab810f13cd53213ab03076558f4bceee9dd158101485700d427c3d9b729c5c12",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-grayscale-7",
+        "accessory-heart",
+        "head-sunset",
+        "glasses-square-watermelon"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1965 Palm Springs modernist gouache painting of white breeze-block walls, a turquoise swimming pool, coral umbrella, and desert palms at sunset.",
+      "copy": [
+        "Breeze-block shadows, turquoise ripples, desert palms at pink dusk.",
+        "Zero balance, full evening, warm air."
+      ]
+    },
+    {
+      "id": "R18",
+      "title": "Neighborhood bank.",
+      "collection": "People Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "Parisian Watercolor",
+      "path": "art/R18.png",
+      "bytes": 1946068,
+      "sha256": "ab950d9046edca2057920a44e266882a0ddc9d8ab2bb6650178d2cb060eb5488",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-foggrey",
+        "accessory-wet-money",
+        "head-cat",
+        "glasses-square-fullblack"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Watercolor and ink illustration of an emerald-green Parisian corner bookshop glowing with warm lanterns above rain-slick cobblestones.",
+      "copy": [
+        "Emerald storefront, warm lanterns, wet cobbles after rain.",
+        "Deposit curiosity; withdraw a story worth keeping."
+      ]
+    },
+    {
+      "id": "R19",
+      "title": "Pocket treasure.",
+      "collection": "Small Change",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "1885 Mineral Chromolithograph",
+      "path": "art/R19.png",
+      "bytes": 1586946,
+      "sha256": "73070449530a5ff9eb7a18621253cd2fc7946c550ea828adc313cbe425abfc6d",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-gunk",
+        "accessory-none",
+        "head-treasurechest",
+        "glasses-square-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1885 Natural History Museum chromolithograph plate of native gold, turquoise, amethyst crystal, malachite, and metallic meteorite specimens.",
+      "copy": [
+        "Native gold, turquoise matrix, amethyst, malachite, star iron.",
+        "The earth has been minting small wonders for four billion years."
+      ]
+    },
+    {
+      "id": "R20",
+      "title": "Do it in style.",
+      "collection": "Tomorrow Money",
+      "series": "Twenty Ways to Be Rich",
+      "collectionStatus": "concept",
+      "style": "1934 Cassandre Art Deco",
+      "path": "art/R20.png",
+      "bytes": 1560729,
+      "sha256": "8978aa605c5f11abc0a00666cf66b198ff16c78dac5133bc0c26222d7e8e9ad5",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "traits": [
+        "body-purple",
+        "accessory-rainbow-steps",
+        "head-crown",
+        "glasses-square-yellow-saturated"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1934 Art Deco travel lithograph of a streamlined champagne-gold and midnight-blue express locomotive crossing a sunlit alpine stone viaduct.",
+      "copy": [
+        "Streamlined brass and midnight steel crossing a sunlit viaduct.",
+        "Wherever the next year takes us, arrive with craft and grace."
+      ]
+    }
+  ]
+}
