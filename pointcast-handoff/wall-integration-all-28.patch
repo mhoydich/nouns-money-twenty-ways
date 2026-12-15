@@ -1,0 +1,226 @@
+diff --git a/public/chain/posters/editions.json b/public/chain/posters/editions.json
+index 774dd64..854f7c9 100644
+--- a/public/chain/posters/editions.json
++++ b/public/chain/posters/editions.json
+@@ -1,6 +1,24 @@
+ {
+   "schema": "pointcast.poster-editions/v1",
+   "editions": [
++    {
++      "id": "twenty-ways",
++      "title": "Twenty Ways to Be Rich",
++      "manifest": "twenty-ways/manifest.json",
++      "receipt": "twenty-ways/receipt.json",
++      "count": 20,
++      "sha256": "72b19c550bcc3d1883110bce556d68bd6b2a4dce6b67c0f25113d6eeea16e8ca",
++      "url": "https://pointcast.xyz/chain/posters/?edition=twenty-ways"
++    },
++    {
++      "id": "prosperity-press",
++      "title": "Prosperity Press",
++      "manifest": "prosperity-press/manifest.json",
++      "receipt": "prosperity-press/receipt.json",
++      "count": 8,
++      "sha256": "6cdce32abed51be81272f0cd05f360c51aad4f8e29bd7fc6aaa167d64d3793fb",
++      "url": "https://pointcast.xyz/chain/posters/?edition=prosperity-press"
++    },
+     {
+       "id": "corner-signs",
+       "title": "Corner Signs",
+diff --git a/public/chain/posters/index.html b/public/chain/posters/index.html
+index 6a56442..8ccba9e 100644
+--- a/public/chain/posters/index.html
++++ b/public/chain/posters/index.html
+@@ -2,21 +2,23 @@
+ <html lang="en"><head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Free Nouns Money and Froggos posters · PointCast</title>
+-<meta name="description" content="Browse 174 free posters in 19 Nouns Money editions, including Corner Signs, hand-painted South LA shop signs with Nouns and with Froggos.">
++<meta name="description" content="Browse 202 free posters in 21 Nouns Money editions, including Twenty Ways to Be Rich (20 archival styles) and Prosperity Press (8 Library of Congress posters &amp; 8 art notes) alongside Corner Signs.">
+ <link rel="canonical" href="https://pointcast.xyz/chain/posters/"><link rel="alternate" type="application/json" href="editions.json" title="All poster editions, manifests and signed receipts">
+ <meta name="theme-color" content="#f8f6ee"><meta property="og:type" content="website">
+-<meta property="og:title" content="Nouns Money — A different kind of rich."><meta property="og:description" content="Corner Signs · Hand-painted South LA shop signs, with Nouns and with Froggos. Browse 174 posters in 19 editions.">
+-<meta property="og:image" content="https://pointcast.xyz/chain/posters/corner-signs/social.jpg"><meta property="og:image:alt" content="Corner Signs — check cashing, corner market and park signs painted around whole Nouns">
++<meta property="og:title" content="Nouns Money — A different kind of rich."><meta property="og:description" content="New · Twenty Ways to Be Rich (20 posters) &amp; Prosperity Press (8 LOC posters + 8 art notes). Browse 202 posters in 21 editions.">
++<meta property="og:image" content="https://pointcast.xyz/chain/posters/twenty-ways/social.jpg"><meta property="og:image:alt" content="Twenty Ways to Be Rich — twenty archival Nouns Money posters paired with original CC0 whole Nouns">
+ <meta property="og:url" content="https://pointcast.xyz/chain/posters/"><meta name="twitter:card" content="summary_large_image">
+-<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="wall.css?v=10"><script type="module" src="wall.js?v=18"></script>
++<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="wall.css?v=10"><script type="module" src="wall.js?v=19"></script>
+ </head><body>
+ <header><a class="word" href="/chain/">PointCast <span>Chain</span></a><a class="stamp" href="#proof">Devnet-2 &nbsp;/&nbsp; Receipts ↘︎</a></header>
+ <main>
+-<section class="headline"><div><h1>Nouns Money</h1><p>A different kind of rich.</p></div><p class="lede"><b>New · Corner Signs.</b> Eight hand-painted shop signs from South LA, with a whole Noun in every window, and <a href="?edition=froggos-corner-signs">the same eight with Froggos</a>. Browse all 174 posters below. <a href="froggos-all/">Explore editions with Froggos ↗</a>
+-<span class="prayer-links"><a href="/print-shop/">Inside El Segundo Print Shop</a><a href="yoga-club/prop-room/">Open The Prop Room</a><a href="yoga-club/">Open Yoga Club</a><a href="/pray/town-blessings/">Read Town Blessings</a><a href="pocket-prayers/">Read Pocket Prayers</a><a href="pocket-prayers/notes.pdf">Print prayer notes</a><a href="pocket-prayers/posters.pdf">Print prayer posters</a></span></p></section>
++<section class="headline"><div><h1>Nouns Money</h1><p>A different kind of rich.</p></div><p class="lede"><b>New · Twenty Ways to Be Rich &amp; Prosperity Press.</b> Twenty archival-style posters plus eight Library of Congress posters, matching 2:1 art notes and the interactive 2027 Prosperity Press, alongside Corner Signs and all 21 editions. Browse all 202 posters below. <a href="froggos-all/">Explore editions with Froggos ↗</a>
++<span class="prayer-links"><a href="twenty-ways/">Open Twenty Ways (20)</a><a href="twenty-ways/posters.pdf">Print 20 posters PDF</a><a href="prosperity-press/">Open Prosperity Press</a><a href="prosperity-press/notes.pdf">Print prosperity notes</a><a href="prosperity-press/posters.pdf">Print prosperity posters</a><a href="/print-shop/">Inside El Segundo Print Shop</a><a href="yoga-club/prop-room/">Open The Prop Room</a><a href="yoga-club/">Open Yoga Club</a><a href="/pray/town-blessings/">Read Town Blessings</a><a href="pocket-prayers/">Read Pocket Prayers</a><a href="pocket-prayers/notes.pdf">Print prayer notes</a><a href="pocket-prayers/posters.pdf">Print prayer posters</a></span></p></section>
+ <nav aria-label="Browse posters">
+ <div class="editions">
+-<a data-view="all" href="./" aria-current="page">All editions <span>174</span></a>
++<a data-view="all" href="./" aria-current="page">All editions <span>202</span></a>
++<a data-view="twenty-ways" href="?edition=twenty-ways">Twenty Ways <span>20</span></a>
++<a data-view="prosperity-press" href="?edition=prosperity-press">Prosperity Press <span>8</span></a>
+ <a data-view="corner-signs" href="?edition=corner-signs">Corner Signs <span>8</span></a>
+ <a data-view="froggos-corner-signs" href="?edition=froggos-corner-signs">Froggos · Corner Signs <span>8</span></a>
+ <a data-view="el-segundo-print-shop" href="?edition=el-segundo-print-shop">El Segundo Print Shop <span>4</span></a>
+@@ -39,10 +41,94 @@
+ <a href="froggos-all/">All Editions × Froggos ↗</a>
+ </div><div class="filters">
+ <label><span class="sr">Collection</span><select id="set"><option value="">All collections</option><option>Tez Dozen</option><option>Froggos After Hours</option><option>Good for Nothing</option><option>People Money</option><option>Machine Money</option><option>Not for Sale</option><option>Small Change</option><option>The Chain Letter</option><option>The Offline Club</option><option>Tomorrow Money</option></select></label>
+-<label><span class="sr">Print style</span><select id="kind"><option value="">All styles</option><option>Corner Signs</option><option>Froggos · Corner Signs</option><option>El Segundo Print Shop</option><option>Club Douze</option><option>Tez Dozen ’88</option><option>The Prop Room</option><option>Atari 130XE</option><option>Plain English</option><option>Yoga Club</option><option>Town Blessings</option><option>Froggos · DDB ’60s</option><option>Borrowed Light</option><option>Pocket Prayers</option><option>Sunny Side</option><option>The Fine Print</option><option>Big Type</option><option>Painted Notes</option><option>Small Ads</option><option>Photographs</option><option>Denominations</option><option>Postage</option><option>Billboards</option><option>Keepsakes</option></select></label>
++<label><span class="sr">Print style</span><select id="kind"><option value="">All styles</option><option>Twenty Ways to Be Rich</option><option>Prosperity Press</option><option>Corner Signs</option><option>Froggos · Corner Signs</option><option>El Segundo Print Shop</option><option>Club Douze</option><option>Tez Dozen ’88</option><option>The Prop Room</option><option>Atari 130XE</option><option>Plain English</option><option>Yoga Club</option><option>Town Blessings</option><option>Froggos · DDB ’60s</option><option>Borrowed Light</option><option>Pocket Prayers</option><option>Sunny Side</option><option>The Fine Print</option><option>Big Type</option><option>Painted Notes</option><option>Small Ads</option><option>Photographs</option><option>Denominations</option><option>Postage</option><option>Billboards</option><option>Keepsakes</option></select></label>
+ <button id="reset" hidden>Reset</button></div></nav>
+ <div class="total" aria-live="polite"></div>
+ <div id="wall">
++<a class="print" href="twenty-ways/art/R01.png" data-id="R01" data-set="Good for Nothing" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Morning light is free. Sunlit Kyoto cedar tea house veranda woodblock print with a steaming celadon matcha bowl on tatami overlooking a moss garden. — Good for Nothing, Twenty Ways to Be Rich" src="twenty-ways/thumb/R01.webp" width="576" height="720" decoding="async">
++ <span class="caption"><span>R01</span> Good for Nothing <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R02.png" data-id="R02" data-set="Small Change" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Keep the change. 1958 Tokyo jazz kissa print in cobalt and marigold showing a brass trumpet, 12-inch vinyl record, and steaming espresso cup. — Small Change, Twenty Ways to Be Rich" src="twenty-ways/thumb/R02.webp" width="576" height="720" decoding="async">
++ <span class="caption"><span>R02</span> Small Change <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R03.png" data-id="R03" data-set="People Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Pass the bread. Provençal gouache still life of crusty sourdough bread, halved purple figs, golden olive oil, and an olive branch on a sunlit wood table. — People Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R03.webp" width="576" height="720" decoding="async">
++ <span class="caption"><span>R03</span> People Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R04.png" data-id="R04" data-set="Tomorrow Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Quietly compounding. 1925 Art Deco emerald ironwork and brass conservatory dome filled with sunlit tropical palms and bird-of-paradise flowers. — Tomorrow Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R04.webp" width="576" height="720" decoding="async">
++ <span class="caption"><span>R04</span> Tomorrow Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R05.png" data-id="R05" data-set="Machine Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Built to outlast. Swiss Bauhaus exploded horology drawing of a gold and blued-steel mechanical watch escapement with ruby bearings on cream rag paper. — Machine Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R05.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R05</span> Machine Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R06.png" data-id="R06" data-set="Not for Sale" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Not on the menu. 1930s Italian Amalfi coast citrus lithograph of bright yellow lemons overhanging a cerulean Mediterranean harbor and cliffside village. — Not for Sale, Twenty Ways to Be Rich" src="twenty-ways/thumb/R06.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R06</span> Not for Sale <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R07.png" data-id="R07" data-set="The Offline Club" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Leave your phone. Impasto oil painting of a quiet wooden pier stretching into glassy indigo Pacific swells under a warm apricot twilight sky. — The Offline Club, Twenty Ways to Be Rich" src="twenty-ways/thumb/R07.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R07</span> The Offline Club <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R08.png" data-id="R08" data-set="The Chain Letter" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Folded with care. 19th-century French hand-combed turquoise, terracotta, and gold marbled paper beneath a cotton envelope sealed with crimson wax. — The Chain Letter, Twenty Ways to Be Rich" src="twenty-ways/thumb/R08.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R08</span> The Chain Letter <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R09.png" data-id="R09" data-set="Good for Nothing" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Rich in time. Renaissance hand-tinted vellum engraving of an ornate gilded brass astronomical orrery with sun, crescent moon, and stars on indigo. — Good for Nothing, Twenty Ways to Be Rich" src="twenty-ways/thumb/R09.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R09</span> Good for Nothing <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R10.png" data-id="R10" data-set="People Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Room at the table. Vibrant hand-painted Mexican Talavera ceramic tile mosaic with cobalt blue rings, marigold flowers, and a warm smiling sun medallion. — People Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R10.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R10</span> People Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R11.png" data-id="R11" data-set="Small Change" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Small town gold. 1938 American WPA National Park silkscreen of sunlit red-ochre canyon cliffs, sage pine trees, and a winding turquoise river. — Small Change, Twenty Ways to Be Rich" src="twenty-ways/thumb/R11.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R11</span> Small Change <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R12.png" data-id="R12" data-set="Not for Sale" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Soft power. Dutch Golden Age oil still life of an iridescent oyster shell holding a luminous pearl beside blush pink peonies on dark moss velvet. — Not for Sale, Twenty Ways to Be Rich" src="twenty-ways/thumb/R12.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R12</span> Not for Sale <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R13.png" data-id="R13" data-set="Machine Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Good machinery. 1962 Italian Milanese modernist graphic print of interlocking coral-red, mustard-gold, ivory, and charcoal geometric key circles. — Machine Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R13.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R13</span> Machine Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R14.png" data-id="R14" data-set="The Chain Letter" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Send it onward. 1928 vintage engraved airmail postage stamp featuring a silver biplane soaring over cumulus clouds and alpine peaks with red-and-blue stripes. — The Chain Letter, Twenty Ways to Be Rich" src="twenty-ways/thumb/R14.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R14</span> The Chain Letter <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R15.png" data-id="R15" data-set="The Offline Club" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Unreachable till Monday. Nordic hand-carved woodblock print of a warm-lit snow-dusted timber cabin beside a frozen lake beneath emerald and gold northern lights. — The Offline Club, Twenty Ways to Be Rich" src="twenty-ways/thumb/R15.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R15</span> The Offline Club <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R16.png" data-id="R16" data-set="Tomorrow Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Future heirloom. Minimalist photograph of a precision hand-cut smoked and clear octagonal crystal prism casting subtle rainbow caustics on warm plaster. — Tomorrow Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R16.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R16</span> Tomorrow Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R17.png" data-id="R17" data-set="Good for Nothing" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Paid in sunsets. 1965 Palm Springs modernist gouache painting of white breeze-block walls, a turquoise swimming pool, coral umbrella, and desert palms at sunset. — Good for Nothing, Twenty Ways to Be Rich" src="twenty-ways/thumb/R17.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R17</span> Good for Nothing <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R18.png" data-id="R18" data-set="People Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Neighborhood bank. Watercolor and ink illustration of an emerald-green Parisian corner bookshop glowing with warm lanterns above rain-slick cobblestones. — People Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R18.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R18</span> People Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R19.png" data-id="R19" data-set="Small Change" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Pocket treasure. 1885 Natural History Museum chromolithograph plate of native gold, turquoise, amethyst crystal, malachite, and metallic meteorite specimens. — Small Change, Twenty Ways to Be Rich" src="twenty-ways/thumb/R19.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R19</span> Small Change <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="twenty-ways/art/R20.png" data-id="R20" data-set="Tomorrow Money" data-edition="twenty-ways" data-kind="Twenty Ways to Be Rich">
++ <img alt="Do it in style. 1934 Art Deco travel lithograph of a streamlined champagne-gold and midnight-blue express locomotive crossing a sunlit alpine stone viaduct. — Tomorrow Money, Twenty Ways to Be Rich" src="twenty-ways/thumb/R20.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>R20</span> Tomorrow Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W01.png" data-id="W01" data-set="Good for Nothing" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Open to everyone. Gilded Venetian mosaic rotunda and cream marble arches of the Jefferson Building Great Hall bathed in warm morning sunbeams. — Good for Nothing, Prosperity Press" src="prosperity-press/thumb/W01.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W01</span> Good for Nothing <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W02.png" data-id="W02" data-set="People Money" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Stitched in common. Hand-stitched American folklife patchwork star quilt in indigo denim, madder crimson, ochre yellow, sage green, and linen. — People Money, Prosperity Press" src="prosperity-press/thumb/W02.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W02</span> People Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W03.png" data-id="W03" data-set="Machine Money" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Drawn before minted. Prussian blue cyanotype invention blueprint with luminous white engraved clockwork gears, drafting compasses, and botanical ferns. — Machine Money, Prosperity Press" src="prosperity-press/thumb/W03.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W03</span> Machine Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W04.png" data-id="W04" data-set="Not for Sale" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Keep the plate. Japanese woodblock print of vermilion California poppies and cobalt irises above seafoam ocean waves under a rose-ivory dawn sky. — Not for Sale, Prosperity Press" src="prosperity-press/thumb/W04.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W04</span> Not for Sale <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W05.png" data-id="W05" data-set="Small Change" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Title before subject. Hammered brass gramophone horn, 78rpm shellac records, and open oak card-catalog drawers in warm golden reading-room lamplight. — Small Change, Prosperity Press" src="prosperity-press/thumb/W05.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W05</span> Small Change <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W06.png" data-id="W06" data-set="The Chain Letter" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Pass the margin. Illuminated Renaissance botanical manuscript border in burnished gold-leaf acanthus vines, blue wildflowers, crimson berries, and a tiny goldfinch on open vellum. — The Chain Letter, Prosperity Press" src="prosperity-press/thumb/W06.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W06</span> The Chain Letter <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W07.png" data-id="W07" data-set="The Offline Club" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Borrowed darkness. Luminous silver-nitrate 35mm cinema projector beam cutting through golden dust motes toward a moonlit ocean screen in a quiet midnight theater. — The Offline Club, Prosperity Press" src="prosperity-press/thumb/W07.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W07</span> The Offline Club <span class="expand" aria-hidden="true">↗︎</span></span></a>
++<a class="print" href="prosperity-press/art/W08.png" data-id="W08" data-set="Tomorrow Money" data-edition="prosperity-press" data-kind="Prosperity Press">
++ <img alt="Chart the open sky. Seventeenth-century hand-colored celestial star atlas with twin indigo and gold-leaf hemispheres surrounded by baroque sunbeams on aged vellum. — Tomorrow Money, Prosperity Press" src="prosperity-press/thumb/W08.webp" width="576" height="720" loading="lazy" decoding="async">
++ <span class="caption"><span>W08</span> Tomorrow Money <span class="expand" aria-hidden="true">↗︎</span></span></a>
+ <a class="print" href="corner-signs/art/CS01.png" data-id="CS01" data-set="Good for Nothing" data-edition="corner-signs" data-kind="Corner Signs">
+  <img alt="Checks not cashed. A yellow check-cashing sign with red-shaded letters over an arched window, with a whole CC0 Noun in the window." src="corner-signs/thumb/CS01.webp" width="576" height="720" decoding="async">
+  <span class="caption"><span>CS01</span> Checks not cashed. <span class="expand" aria-hidden="true">↗︎</span></span></a>
+@@ -567,10 +653,16 @@
+  <span class="caption"><span>39</span> The Offline Club <span class="expand" aria-hidden="true">↗︎</span></span></a></div>
+ <section id="proof">
+ <div><div class="kicker">POINTCAST NOTARY &nbsp; / &nbsp; DEVNET-2</div>
+-<h2>Nineteen editions.<br>Nineteen receipts.</h2>
++<h2>Twenty-one editions.<br>Twenty-one receipts.</h2>
+ <p>Each signed stamp records a fingerprint of one edition’s file list. The list gives each poster’s size, SHA-256 hash and artwork details.</p>
+ <p>Big Type and Small Ads both carry the numbers 41–48. Look for B41–B48 here to find the Big Type prints.</p>
+ <div class="records">
++<article><h3>Twenty Ways to Be Rich · 20 posters</h3>
++<p>Awaiting Devnet-2 notary stamp · Original CC0 Nouns</p>
++<div class="links"><a href="twenty-ways/manifest.json" download="twenty-ways-manifest.json">Manifest ↓</a><a href="twenty-ways/posters.pdf">20 Posters PDF ↓</a><a href="twenty-ways/">Open Gallery ↗</a></div></article>
++<article><h3>Prosperity Press · 8 posters &amp; 8 art notes</h3>
++<p>Awaiting Devnet-2 notary stamp · Library of Congress × Original CC0 Nouns</p>
++<div class="links"><a href="prosperity-press/manifest.json" download="prosperity-press-manifest.json">Manifest ↓</a><a href="prosperity-press/posters.pdf">Posters PDF ↓</a><a href="prosperity-press/notes.pdf">Notes PDF ↓</a><a href="prosperity-press/">Open Prosperity Press ↗</a></div></article>
+ <article><h3>Corner Signs · 8 posters</h3>
+ <p><a href="/chain/verify-a-block/#b=19814">Stamp 19,814</a> &nbsp;·&nbsp; <a href="/chain/verify-a-block/#b=19816">Broadcast 19,816</a> · Original CC0 Nouns</p>
+ <div class="links"><a href="corner-signs/manifest.json" download="corner-signs-manifest.json">Manifest ↓</a><a href="corner-signs/receipt.json" download="corner-signs-receipt.json">Receipt ↓</a></div></article>
+@@ -632,10 +724,10 @@
+ <p>PointCast hosts the images. The single-sequencer devnet can reset. A receipt checks file integrity. It carries no monetary value and makes no claim about ownership or authorship.</p></div>
+ <div class="tools">
+ <h3>Check all editions</h3>
+-<p>Check 19 manifests and 19 signed stamps. The full check also downloads all 174 original posters, about 229 MB.</p>
+-<div class="buttons"><button id="stamp">Verify stamps</button><button id="all">Check all 174</button></div>
++<p>Check 21 manifests and 21 signed stamps. The full check also downloads all 202 original posters, about 278 MB.</p>
++<div class="buttons"><button id="stamp">Verify stamps</button><button id="all">Check all 202</button></div>
+ <p class="result" role="status" id="verdict"></p>
+-<h3>Check a saved PNG</h3><p>Choose an original poster or an art note from Town Blessings or Pocket Prayers to identify a match. Your file stays on this device.</p>
++<h3>Check a saved PNG</h3><p>Choose an original poster or an art note from Prosperity Press, Town Blessings or Pocket Prayers to identify a match. Your file stays on this device.</p>
+ <label class="local">Choose a file<input id="local" type="file" accept="image/png,.png"></label>
+ <p class="result" role="status" id="local-result"></p>
+ <div class="links"><a href="editions.json" download>Edition index ↓</a><a href="/chain/notary/">Notary ↗︎</a></div>
+diff --git a/public/chain/posters/wall.js b/public/chain/posters/wall.js
+index 2f1170e..a811bc3 100644
+--- a/public/chain/posters/wall.js
++++ b/public/chain/posters/wall.js
+@@ -3,6 +3,10 @@ import {readCollection,verifyFile,verifyStamp} from '../apps/collection-proof.js
+ // Each edition keeps its own pinned manifest. An older poster link never
+ // needs a newer receipt or even the edition index in order to work.
+ const editions = new Map([
++  ['twenty-ways', {title:'Twenty Ways to Be Rich', file:'twenty-ways/manifest.json', receipt:'twenty-ways/receipt.json', count:20,
++    hash:'72b19c550bcc3d1883110bce556d68bd6b2a4dce6b67c0f25113d6eeea16e8ca', series:'TWENTY WAYS TO BE RICH · 20 ARCHIVAL TRADITIONS × CC0 NOUNS', download:'Twenty-Ways-'}],
++  ['prosperity-press', {title:'Prosperity Press', file:'prosperity-press/manifest.json', receipt:'prosperity-press/receipt.json', count:8,
++    hash:'6cdce32abed51be81272f0cd05f360c51aad4f8e29bd7fc6aaa167d64d3793fb', series:'PROSPERITY PRESS · LIBRARY OF CONGRESS × CC0 NOUNS', download:'Prosperity-Press-'}],
+   ['corner-signs', {title:'Corner Signs', file:'corner-signs/manifest.json', receipt:'corner-signs/receipt.json', count:8,
+     hash:'a175cf771de8c8449fd4103cd4e49b14c8bc242cdaf034a00566951041b37c73', series:'CORNER SIGNS · SOUTH LA HAND-PAINTED', download:'Corner-Signs-'}],
+   ['froggos-corner-signs', {title:'Froggos · Corner Signs', file:'froggos-corner-signs/manifest.json', receipt:'froggos-corner-signs/receipt.json', count:8,
+@@ -124,8 +128,16 @@ async function show(card) {
+   const atari=card.dataset.edition==='atari-130xe';
+   const props=card.dataset.edition==='prop-room';
+   const yoga=props || card.dataset.edition==='yoga-club';
+-  reader.hidden=!atari && !yoga && !town && card.dataset.edition!=='pocket-prayers';
+-  if(atari){
++  const press=card.dataset.edition==='prosperity-press';
++  const twenty=card.dataset.edition==='twenty-ways';
++  reader.hidden=!press && !twenty && !atari && !yoga && !town && card.dataset.edition!=='pocket-prayers';
++  if(press){
++    reader.textContent='Open Prosperity Press';
++    reader.href='prosperity-press/#posters-'+id;
++  } else if(twenty){
++    reader.textContent='Open Twenty Ways';
++    reader.href='twenty-ways/#'+id;
++  } else if(atari){
+     reader.textContent='Read the story';
+     reader.href='https://hoydich.wordpress.com/2026/12/13/froggos-after-hours-atari-130xe/';
+   } else if(yoga){
