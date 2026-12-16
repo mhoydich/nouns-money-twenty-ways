@@ -387,6 +387,9 @@
       transition: opacity 0.25s ease, transform 0.3s cubic-bezier(.15,.8,.25,1.35);
     }
     .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    @media (max-width: 780px) {
+      .toast { top: calc(max(14px, env(safe-area-inset-top)) + 58px); font-size: 12px; padding: 6px 13px; }
+    }
   </style>
 </head>
 <body>
