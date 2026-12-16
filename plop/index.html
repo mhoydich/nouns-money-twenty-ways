@@ -368,6 +368,13 @@
       border: 1px solid var(--track); font-weight: 800; color: var(--ink);
     }
 
+    .round svg {
+      width: 24px; height: 24px; display: block;
+      filter: drop-shadow(0 1.5px 1px rgba(67, 43, 32, 0.16));
+      transition: transform 0.2s cubic-bezier(.15,.8,.25,1.4);
+    }
+    body.night .round svg { filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35)); }
+    .round:hover svg { transform: scale(1.07); }
     .toast {
       position: fixed; top: max(22px, env(safe-area-inset-top)); left: 50%;
       transform: translate(-50%, -18px);
@@ -402,10 +409,10 @@
   </header>
 
   <div class="top-tools" role="toolbar" aria-label="Studio Controls">
-    <button id="themeBtn" class="round" type="button" title="Daylight / Nightfall (N)" aria-label="Toggle Daylight or Nightfall">☾</button>
-    <button id="soundBtn" class="round is-accent" type="button" title="Sound On / Off (M)" aria-label="Toggle Sound" aria-pressed="true">♪</button>
-    <button id="nounBtn" class="round" type="button" title="Fresh CC0 Noun (R)" aria-label="Fresh CC0 Noun">✦</button>
-    <button id="focusBtn" class="round" type="button" title="Focus Mode (F)" aria-label="Toggle Focus Mode">◎</button>
+    <button id="themeBtn" class="round" type="button" title="Daylight / Nightfall (N)" aria-label="Toggle Daylight or Nightfall"></button>
+    <button id="soundBtn" class="round is-accent" type="button" title="Sound On / Off (M)" aria-label="Toggle Sound" aria-pressed="true"></button>
+    <button id="nounBtn" class="round" type="button" title="Fresh CC0 Noun (R)" aria-label="Fresh CC0 Noun"></button>
+    <button id="focusBtn" class="round" type="button" title="Focus Mode (F)" aria-label="Toggle Focus Mode"></button>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -435,8 +442,8 @@
   </nav>
 
   <div class="bot-tools">
-    <button id="guideBtn" class="round" type="button" title="How to Play (?)" aria-label="Open Toy Guide">?</button>
-    <button id="resetBtn" class="round" type="button" title="Fresh Toy / Refill" aria-label="Reset Current Toy">↻</button>
+    <button id="guideBtn" class="round" type="button" title="How to Play (?)" aria-label="Open Toy Guide"></button>
+    <button id="resetBtn" class="round" type="button" title="Fresh Toy / Refill" aria-label="Reset Current Toy"></button>
   </div>
 
   <dialog id="bookModal" class="book" aria-labelledby="bookTitle">
@@ -837,7 +844,6 @@
         if (s.night) {
           app.night = true;
           document.body.classList.add('night');
-          document.getElementById('themeBtn').textContent = '☀';
           document.getElementById('themeMeta').setAttribute('content', '#232842');
         }
         if (s.sound === false) {
@@ -1231,9 +1237,33 @@
       }
     }
 
+    function drawMiniNoggles(g, cx, cy, u, frameCol, lensBg = '#fff9ee', pupilCol = '#2b1c14') {
+      // Crisp 15x6 pixel-exact Nouns Noggles centered at (cx, cy)
+      const ox = cx - u * 7.5, oy = cy - u * 3;
+      g.save();
+      g.fillStyle = frameCol;
+      // Left temple arm
+      g.fillRect(ox, oy + u * 2, u * 3, u);
+      g.fillRect(ox, oy + u * 2, u, u * 3);
+      // Left frame (x=3..8)
+      g.fillRect(ox + u * 3, oy, u * 5, u * 6);
+      // Bridge (x=8..9)
+      g.fillRect(ox + u * 8, oy + u * 2, u, u);
+      // Right frame (x=9..14)
+      g.fillRect(ox + u * 9, oy, u * 5, u * 6);
+      // Lenses (white left half, dark pupil right half)
+      g.fillStyle = lensBg;
+      g.fillRect(ox + u * 4, oy + u, u * 1.5, u * 4);
+      g.fillRect(ox + u * 10, oy + u, u * 1.5, u * 4);
+      g.fillStyle = pupilCol;
+      g.fillRect(ox + u * 5.5, oy + u, u * 1.5, u * 4);
+      g.fillRect(ox + u * 11.5, oy + u, u * 1.5, u * 4);
+      g.restore();
+    }
+
     function getSnapRect(i) {
       const col = i % 2, row = Math.floor(i / 2);
-      const bw = 132, bh = 98, gap = 10;
+      const bw = 136, bh = 100, gap = 6;
       const x0 = CX - bw - gap / 2, y0 = CY - (bh * 2 + gap * 1.5) - 18;
       return { x: x0 + col * (bw + gap), y: y0 + row * (bh + gap), w: bw, h: bh };
     }
@@ -1246,9 +1276,11 @@
       ctx.beginPath(); ctx.ellipse(CX, CY + 286, 146, 26, 0, 0, Math.PI * 2); ctx.fill();
 
       const stickG = ctx.createLinearGradient(CX - 28, CY + 190, CX + 28, CY + 290);
-      stickG.addColorStop(0, '#f0cfa0'); stickG.addColorStop(1, '#c9985a');
+      stickG.addColorStop(0, '#f4d6a8'); stickG.addColorStop(0.5, '#e2b576'); stickG.addColorStop(1, '#c48f4e');
       ctx.fillStyle = stickG;
       roundedRect(ctx, CX - 26, CY + 185, 52, 102, 24); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.28)';
+      roundedRect(ctx, CX - 18, CY + 195, 10, 76, 5); ctx.fill();
 
       const underG = ctx.createLinearGradient(barX, barY, barX + barW, barY + barH);
       underG.addColorStop(0, '#fff7cc'); underG.addColorStop(0.5, fl.under); underG.addColorStop(1, '#e6aa2b');
@@ -1265,24 +1297,34 @@
         if (app.snap.cracked[i]) continue;
         const r = getSnapRect(i);
         ctx.save();
+        // Bottom 3D lip shadow
         ctx.fillStyle = fl.lo;
-        roundedRect(ctx, r.x, r.y + 7, r.w, r.h, 20); ctx.fill();
+        roundedRect(ctx, r.x, r.y + 7, r.w, r.h, 21); ctx.fill();
+        // Plump molded square body
         const sg = ctx.createLinearGradient(r.x, r.y, r.x + r.w, r.y + r.h);
-        sg.addColorStop(0, fl.hi); sg.addColorStop(0.55, fl.mid); sg.addColorStop(1, fl.lo);
+        sg.addColorStop(0, fl.hi); sg.addColorStop(0.52, fl.mid); sg.addColorStop(1, fl.lo);
         ctx.fillStyle = sg;
-        roundedRect(ctx, r.x, r.y, r.w, r.h, 20); ctx.fill();
+        roundedRect(ctx, r.x, r.y, r.w, r.h, 21); ctx.fill();
+        // Inner molded chocolate facet
+        ctx.strokeStyle = 'rgba(255,255,255,0.16)'; ctx.lineWidth = 2.5;
+        roundedRect(ctx, r.x + 8, r.y + 8, r.w - 16, r.h - 16, 14); ctx.stroke();
         if (i < 2) {
-          ctx.strokeStyle = fl.drizzle; ctx.lineWidth = 7; ctx.lineCap = 'round';
+          ctx.strokeStyle = fl.drizzle; ctx.lineWidth = 7.5; ctx.lineCap = 'round';
           ctx.beginPath();
           ctx.moveTo(r.x + 18, r.y + 22);
           ctx.quadraticCurveTo(r.x + r.w * 0.5, r.y + 44, r.x + r.w - 18, r.y + 20);
           ctx.stroke();
+          ctx.strokeStyle = 'rgba(255,255,255,0.55)'; ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.moveTo(r.x + 24, r.y + 20);
+          ctx.quadraticCurveTo(r.x + r.w * 0.5, r.y + 39, r.x + r.w - 26, r.y + 19);
+          ctx.stroke();
         }
-        ctx.fillStyle = 'rgba(255,255,255,0.22)';
-        roundedRect(ctx, r.x + 12, r.y + 10, r.w - 24, 14, 7); ctx.fill();
-        ctx.fillStyle = 'rgba(255,244,220,0.58)'; ctx.font = '900 18px sans-serif';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText('⌐◨-◨', r.x + r.w / 2, r.y + r.h * 0.58);
+        // Glossy specular pill highlight
+        ctx.fillStyle = 'rgba(255,255,255,0.24)';
+        roundedRect(ctx, r.x + 14, r.y + 10, r.w - 28, 13, 6.5); ctx.fill();
+        // Crisp embossed vector Nouns Noggles crest!
+        drawMiniNoggles(ctx, r.x + r.w / 2, r.y + r.h * 0.59, 4.0, 'rgba(255,244,220,0.68)', 'rgba(255,255,255,0.85)', fl.lo);
         ctx.restore();
       }
 
@@ -1600,41 +1642,160 @@
     });
 
     // =========================================================================
-    // 7. MINIATURE HAND-PAINTED TRAY & GUIDE ICONS + HUD SYNC
+    // 7. RETINA 3D-SHADED TOY ICONS & PLUMP GLOSSY SVG CONTROL BUTTONS
     // =========================================================================
+    const UI_ICONS = {
+      moon: `<svg viewBox="0 0 28 28" fill="none"><defs><linearGradient id="im" x1="6" y1="4" x2="22" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd966"/><stop offset="1" stop-color="#f29d18"/></linearGradient></defs><path d="M18.8 18.2a8.2 8.2 0 0 1-9.4-11.2.9.9 0 0 0-1.1-1.2 9.4 9.4 0 1 0 11.7 13.5.9.9 0 0 0-1.2-1.1Z" fill="url(#im)" stroke="#c77808" stroke-width="1.4" stroke-linejoin="round"/><circle cx="19.5" cy="7.5" r="1.6" fill="#ffd966"/><circle cx="22.2" cy="11.2" r="1.05" fill="#f7b928"/></svg>`,
+      sun: `<svg viewBox="0 0 28 28" fill="none"><defs><radialGradient id="is" cx="40%" cy="35%" r="65%"><stop stop-color="#fff4b8"/><stop offset="0.55" stop-color="#ffd244"/><stop offset="1" stop-color="#f29612"/></radialGradient></defs><g stroke="#ffd244" stroke-width="2.4" stroke-linecap="round"><path d="M14 3.2v2.4M14 22.4v2.4M3.2 14h2.4M22.4 14h2.4M6.4 6.4l1.7 1.7M19.9 19.9l1.7 1.7M21.6 6.4l-1.7 1.7M8.1 19.9l-1.7 1.7"/></g><circle cx="14" cy="14" r="5.6" fill="url(#is)" stroke="#d98206" stroke-width="1.3"/><ellipse cx="12.4" cy="12.2" rx="1.8" ry="1.1" transform="rotate(-30 12.4 12.2)" fill="rgba(255,255,255,0.75)"/></svg>`,
+      soundOn: `<svg viewBox="0 0 28 28" fill="none"><path d="M11.2 19.4V8.8c0-.8.5-1.5 1.3-1.7l8.2-2c1-.25 2 .5 2 1.55v10.2" stroke="#432b20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.2 11.8l11.5-2.7" stroke="#432b20" stroke-width="2.3" stroke-linecap="round"/><ellipse cx="8.6" cy="20.2" rx="3.4" ry="2.7" transform="rotate(-16 8.6 20.2)" fill="#432b20"/><ellipse cx="19.6" cy="17.6" rx="3.4" ry="2.7" transform="rotate(-16 19.6 17.6)" fill="#432b20"/><circle cx="7.6" cy="19.4" r="0.8" fill="rgba(255,255,255,0.55)"/><circle cx="18.6" cy="16.8" r="0.8" fill="rgba(255,255,255,0.55)"/></svg>`,
+      soundOff: `<svg viewBox="0 0 28 28" fill="none"><path d="M11.2 19.4V8.8c0-.8.5-1.5 1.3-1.7l8.2-2c1-.25 2 .5 2 1.55v10.2" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/><ellipse cx="8.6" cy="20.2" rx="3.2" ry="2.5" transform="rotate(-16 8.6 20.2)" fill="currentColor" opacity="0.5"/><ellipse cx="19.6" cy="17.6" rx="3.2" ry="2.5" transform="rotate(-16 19.6 17.6)" fill="currentColor" opacity="0.5"/><path d="M5.5 6.5l17 15" stroke="#f06a56" stroke-width="2.8" stroke-linecap="round"/></svg>`,
+      noggles: `<svg viewBox="0 0 28 28" fill="none"><rect x="2.2" y="12.2" width="4.2" height="2.4" rx="1" fill="#f0544f"/><rect x="2.2" y="12.2" width="2.4" height="5.4" rx="1" fill="#f0544f"/><rect x="6" y="9" width="9.2" height="10" rx="2.2" fill="#f0544f"/><rect x="14.4" y="12.2" width="2.4" height="2.4" fill="#f0544f"/><rect x="16.4" y="9" width="9.2" height="10" rx="2.2" fill="#f0544f"/><rect x="8" y="11" width="2.6" height="6" rx="0.8" fill="#ffffff"/><rect x="10.6" y="11" width="2.6" height="6" rx="0.8" fill="#2d1d16"/><rect x="18.4" y="11" width="2.6" height="6" rx="0.8" fill="#ffffff"/><rect x="21" y="11" width="2.6" height="6" rx="0.8" fill="#2d1d16"/></svg>`,
+      focusIn: `<svg viewBox="0 0 28 28" fill="none"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 10.5V7.5a2 2 0 0 1 2-2h3M17.5 5.5h3a2 2 0 0 1 2 2v3M22.5 17.5v3a2 2 0 0 1-2 2h-3M10.5 22.5h-3a2 2 0 0 1-2-2v-3"/></g><circle cx="14" cy="14" r="3.4" fill="#ffcf37" stroke="currentColor" stroke-width="1.6"/></svg>`,
+      focusOut: `<svg viewBox="0 0 28 28" fill="none"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5v3a2 2 0 0 1-2 2h-3M22.5 10.5h-3a2 2 0 0 1-2-2v-3M17.5 22.5v-3a2 2 0 0 1 2-2h3M5.5 17.5h3a2 2 0 0 1 2 2v3"/></g><circle cx="14" cy="14" r="2.6" fill="#f06a56"/></svg>`,
+      guide: `<svg viewBox="0 0 28 28" fill="none"><rect x="4.5" y="4.5" width="19" height="19" rx="6" fill="#ff967d" opacity="0.22"/><path d="M10.6 10.6c0-2 1.6-3.4 3.6-3.4 2.1 0 3.6 1.3 3.6 3.1 0 1.4-.7 2.2-2.1 3-.9.5-1.5 1-1.5 2v.4" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><circle cx="14.2" cy="19.9" r="1.8" fill="#f06a56"/></svg>`,
+      reset: `<svg viewBox="0 0 28 28" fill="none"><path d="M21.2 13.8a7.4 7.4 0 1 1-2.1-5.2" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><path d="M19.8 5.2v4.6h-4.6" stroke="#f39d12" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+    };
+
+    function syncToolIcons() {
+      document.getElementById('themeBtn').innerHTML = app.night ? UI_ICONS.sun : UI_ICONS.moon;
+      document.getElementById('soundBtn').innerHTML = audio.on ? UI_ICONS.soundOn : UI_ICONS.soundOff;
+      document.getElementById('nounBtn').innerHTML = UI_ICONS.noggles;
+      document.getElementById('focusBtn').innerHTML = app.focus ? UI_ICONS.focusOut : UI_ICONS.focusIn;
+      document.getElementById('guideBtn').innerHTML = UI_ICONS.guide;
+      document.getElementById('resetBtn').innerHTML = UI_ICONS.reset;
+    }
+
     function drawToyIcon(iconCanvas, id) {
       const g = iconCanvas.getContext('2d');
       const s = iconCanvas.width, m = s / 2;
       g.clearRect(0, 0, s, s);
+      // Soft ambient ground shadow under every miniature toy!
+      g.fillStyle = 'rgba(67, 43, 32, 0.14)';
+      g.beginPath(); g.ellipse(m, s * 0.85, s * 0.31, s * 0.08, 0, 0, Math.PI * 2); g.fill();
+
       if (id === 'seal') {
-        g.fillStyle = '#f8be2b';
+        // 3D glossy butter-gold 8-petal silicone flower
         for (let i = 0; i < 8; i++) {
-          const a = (i / 8) * Math.PI * 2;
-          g.beginPath(); g.arc(m + Math.cos(a) * s * 0.25, m + Math.sin(a) * s * 0.25, s * 0.15, 0, Math.PI * 2); g.fill();
+          const a = -Math.PI / 2 + (i / 8) * Math.PI * 2;
+          const px = m + Math.cos(a) * s * 0.25, py = m * 0.96 + Math.sin(a) * s * 0.25;
+          g.fillStyle = '#cf7f06';
+          g.beginPath(); g.arc(px, py + s * 0.03, s * 0.145, 0, Math.PI * 2); g.fill();
+          const pg = g.createRadialGradient(px - s * 0.05, py - s * 0.05, s * 0.02, px, py, s * 0.15);
+          pg.addColorStop(0, '#fff4b5'); pg.addColorStop(0.42, '#ffd447'); pg.addColorStop(1, '#e6940e');
+          g.fillStyle = pg;
+          g.beginPath(); g.arc(px, py, s * 0.14, 0, Math.PI * 2); g.fill();
+          g.fillStyle = 'rgba(255,255,255,0.72)';
+          g.beginPath(); g.ellipse(px - s * 0.04, py - s * 0.05, s * 0.04, s * 0.022, -0.6, 0, Math.PI * 2); g.fill();
         }
-        g.fillStyle = '#fff9ec'; g.beginPath(); g.arc(m, m, s * 0.19, 0, Math.PI * 2); g.fill();
-        g.fillStyle = '#432b20'; g.beginPath(); g.arc(m - 4, m - 1, 2, 0, Math.PI * 2); g.arc(m + 4, m - 1, 2, 0, Math.PI * 2); g.fill();
+        const cg = g.createRadialGradient(m - s * 0.06, m * 0.9, s * 0.03, m, m * 0.96, s * 0.22);
+        cg.addColorStop(0, '#ffffff'); cg.addColorStop(0.75, '#fff5e0'); cg.addColorStop(1, '#e5d3b5');
+        g.fillStyle = cg; g.beginPath(); g.arc(m, m * 0.96, s * 0.205, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#432b20';
+        g.beginPath(); g.arc(m - s * 0.065, m * 0.94, s * 0.024, 0, Math.PI * 2); g.arc(m + s * 0.065, m * 0.94, s * 0.024, 0, Math.PI * 2); g.fill();
+        g.fillStyle = 'rgba(255,118,148,0.5)';
+        g.beginPath(); g.ellipse(m - s * 0.11, m * 1.0, s * 0.032, s * 0.02, 0, 0, Math.PI * 2); g.ellipse(m + s * 0.11, m * 1.0, s * 0.032, s * 0.02, 0, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = '#432b20'; g.lineWidth = s * 0.022; g.lineCap = 'round';
+        g.beginPath(); g.arc(m, m * 0.98, s * 0.04, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
       } else if (id === 'stack') {
-        g.fillStyle = '#49cc8c'; roundedRect(g, s * 0.2, s * 0.34, s * 0.6, s * 0.46, s * 0.14); g.fill();
-        g.fillStyle = '#fffaf0'; g.beginPath(); g.arc(m, s * 0.33, s * 0.14, 0, Math.PI * 2); g.fill();
-        g.fillStyle = '#ff5d7a'; g.beginPath(); g.arc(m, s * 0.23, s * 0.08, 0, Math.PI * 2); g.fill();
+        // Glossy emerald-mint fluted jelly on white ceramic saucer + cream + ruby cherry
+        g.fillStyle = '#e5dccb'; g.beginPath(); g.ellipse(m, s * 0.77, s * 0.36, s * 0.1, 0, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#ffffff'; g.beginPath(); g.ellipse(m, s * 0.74, s * 0.35, s * 0.09, 0, 0, Math.PI * 2); g.fill();
+        const jg = g.createLinearGradient(s * 0.2, s * 0.3, s * 0.8, s * 0.76);
+        jg.addColorStop(0, '#9ff2c8'); jg.addColorStop(0.5, '#42c484'); jg.addColorStop(1, '#1d8253');
+        g.fillStyle = jg;
+        g.beginPath();
+        g.moveTo(s * 0.21, s * 0.73); g.quadraticCurveTo(s * 0.24, s * 0.38, s * 0.36, s * 0.35);
+        g.lineTo(s * 0.64, s * 0.35); g.quadraticCurveTo(s * 0.76, s * 0.38, s * 0.79, s * 0.73);
+        g.quadraticCurveTo(m, s * 0.8, s * 0.21, s * 0.73); g.closePath(); g.fill();
+        g.fillStyle = 'rgba(255,255,255,0.52)';
+        g.beginPath(); g.ellipse(s * 0.36, s * 0.51, s * 0.045, s * 0.11, 0.22, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#fffaf0';
+        g.beginPath(); g.arc(m - s * 0.09, s * 0.35, s * 0.08, 0, Math.PI * 2); g.arc(m, s * 0.32, s * 0.1, 0, Math.PI * 2); g.arc(m + s * 0.09, s * 0.35, s * 0.08, 0, Math.PI * 2); g.fill();
+        const ch = g.createRadialGradient(m - s * 0.03, s * 0.2, s * 0.01, m, s * 0.23, s * 0.09);
+        ch.addColorStop(0, '#ff9cb3'); ch.addColorStop(0.45, '#f03e66'); ch.addColorStop(1, '#a81c3f');
+        g.fillStyle = ch; g.beginPath(); g.arc(m, s * 0.23, s * 0.085, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#432b20';
+        g.beginPath(); g.arc(m - s * 0.08, s * 0.59, s * 0.022, 0, Math.PI * 2); g.arc(m + s * 0.08, s * 0.59, s * 0.022, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = '#432b20'; g.lineWidth = s * 0.02; g.lineCap = 'round';
+        g.beginPath(); g.arc(m, s * 0.61, s * 0.035, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
       } else if (id === 'plate') {
-        g.fillStyle = '#e6d3b5'; roundedRect(g, s * 0.18, s * 0.26, s * 0.64, s * 0.56, s * 0.14); g.fill();
-        g.fillStyle = '#6db084'; roundedRect(g, s * 0.16, s * 0.18, s * 0.68, s * 0.5, s * 0.14); g.fill();
-        g.fillStyle = '#ffe585'; g.beginPath(); g.arc(s * 0.64, s * 0.34, s * 0.07, 0, Math.PI * 2); g.fill();
-      } else if (id === 'slice') {
-        ['#ffd685', '#ffabbe', '#a6ebca', '#a3d5ff'].forEach((col, i) => {
-          g.fillStyle = col; roundedRect(g, s * (0.16 + i * 0.16), s * 0.24, s * 0.18, s * 0.54, 4); g.fill();
+        // Plump ceramic pot + lush velvety sage turf cushion + flowers + tiny bee
+        const bg = g.createLinearGradient(0, s * 0.45, 0, s * 0.84);
+        bg.addColorStop(0, '#f7ebda'); bg.addColorStop(1, '#d1ba97');
+        g.fillStyle = bg; roundedRect(g, s * 0.18, s * 0.34, s * 0.64, s * 0.48, s * 0.15); g.fill();
+        const tg = g.createRadialGradient(s * 0.35, s * 0.26, s * 0.05, m, s * 0.42, s * 0.4);
+        tg.addColorStop(0, '#9be0a8'); tg.addColorStop(0.55, '#64ad7c'); tg.addColorStop(1, '#3d7d55');
+        g.fillStyle = tg; roundedRect(g, s * 0.15, s * 0.18, s * 0.7, s * 0.47, s * 0.15); g.fill();
+        g.strokeStyle = 'rgba(255,255,255,0.42)'; g.lineWidth = s * 0.022;
+        roundedRect(g, s * 0.17, s * 0.2, s * 0.66, s * 0.43, s * 0.13); g.stroke();
+        // Tiny golden daisies & bee
+        [[0.32, 0.36], [0.54, 0.5], [0.68, 0.32]].forEach(([fx, fy]) => {
+          g.fillStyle = '#fff5be'; g.beginPath(); g.arc(s * fx, s * fy, s * 0.042, 0, Math.PI * 2); g.fill();
+          g.fillStyle = '#f5a616'; g.beginPath(); g.arc(s * fx, s * fy, s * 0.02, 0, Math.PI * 2); g.fill();
         });
+        g.fillStyle = '#ffd244'; g.beginPath(); g.ellipse(s * 0.64, s * 0.24, s * 0.065, s * 0.045, -0.2, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#432b20'; g.fillRect(s * 0.62, s * 0.2, s * 0.022, s * 0.08);
+        // Cute face on ceramic pot base
+        g.fillStyle = '#432b20';
+        g.beginPath(); g.arc(m - s * 0.08, s * 0.73, s * 0.02, 0, Math.PI * 2); g.arc(m + s * 0.08, s * 0.73, s * 0.02, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = '#432b20'; g.lineWidth = s * 0.018; g.lineCap = 'round';
+        g.beginPath(); g.arc(m, s * 0.73, s * 0.03, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
+      } else if (id === 'slice') {
+        // 3D isometric pastel rainbow banknote brick!
+        const cols = ['#ff9ebb', '#ffd479', '#94e8be', '#92ceff', '#fff7e6'];
+        cols.forEach((col, i) => {
+          const x = s * (0.14 + i * 0.115), y = s * (0.31 - i * 0.018);
+          g.fillStyle = col;
+          roundedRect(g, x, y, s * 0.2, s * 0.48, s * 0.06); g.fill();
+          g.fillStyle = 'rgba(255,255,255,0.34)';
+          roundedRect(g, x + s * 0.025, y + s * 0.03, s * 0.15, s * 0.08, s * 0.03); g.fill();
+          g.strokeStyle = 'rgba(67,43,32,0.14)'; g.lineWidth = s * 0.015;
+          roundedRect(g, x, y, s * 0.2, s * 0.48, s * 0.06); g.stroke();
+        });
+        // Tiny eyes on cream front slice!
+        g.fillStyle = '#432b20';
+        g.beginPath(); g.arc(s * 0.67, s * 0.49, s * 0.02, 0, Math.PI * 2); g.arc(s * 0.75, s * 0.49, s * 0.02, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = '#432b20'; g.lineWidth = s * 0.018; g.lineCap = 'round';
+        g.beginPath(); g.arc(s * 0.71, s * 0.51, s * 0.028, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
       } else if (id === 'snap') {
-        g.fillStyle = '#d6a468'; roundedRect(g, s * 0.44, s * 0.68, s * 0.12, s * 0.22, 4); g.fill();
-        g.fillStyle = '#5c3928'; roundedRect(g, s * 0.24, s * 0.14, s * 0.52, s * 0.6, s * 0.12); g.fill();
-        g.strokeStyle = '#f6c24a'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(s * 0.3, s * 0.28); g.lineTo(s * 0.7, s * 0.28); g.stroke();
+        // Glossy 3D chocolate bullion bar popsicle with caramel drizzle & cute eyes
+        const st = g.createLinearGradient(s * 0.44, s * 0.65, s * 0.56, s * 0.88);
+        st.addColorStop(0, '#f4d3a1'); st.addColorStop(1, '#c48f4e');
+        g.fillStyle = st; roundedRect(g, s * 0.43, s * 0.66, s * 0.14, s * 0.22, s * 0.06); g.fill();
+        g.fillStyle = '#331c12'; roundedRect(g, s * 0.24, s * 0.17, s * 0.52, s * 0.56, s * 0.14); g.fill();
+        const cg = g.createLinearGradient(s * 0.24, s * 0.14, s * 0.76, s * 0.7);
+        cg.addColorStop(0, '#8a5d44'); cg.addColorStop(0.5, '#5b3726'); cg.addColorStop(1, '#361e14');
+        g.fillStyle = cg; roundedRect(g, s * 0.24, s * 0.14, s * 0.52, s * 0.55, s * 0.14); g.fill();
+        g.fillStyle = 'rgba(255,255,255,0.28)';
+        roundedRect(g, s * 0.3, s * 0.19, s * 0.08, s * 0.38, s * 0.04); g.fill();
+        g.strokeStyle = '#ffd24d'; g.lineWidth = s * 0.036; g.lineCap = 'round';
+        g.beginPath(); g.moveTo(s * 0.32, s * 0.26); g.quadraticCurveTo(m, s * 0.36, s * 0.68, s * 0.25); g.stroke();
+        g.fillStyle = '#fff5e4';
+        g.beginPath(); g.arc(m - s * 0.08, s * 0.48, s * 0.025, 0, Math.PI * 2); g.arc(m + s * 0.08, s * 0.48, s * 0.025, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = '#fff5e4'; g.lineWidth = s * 0.02; g.lineCap = 'round';
+        g.beginPath(); g.arc(m, s * 0.5, s * 0.036, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
       } else if (id === 'box') {
-        g.fillStyle = '#b8dfc9'; g.beginPath(); g.ellipse(m, s * 0.68, s * 0.34, s * 0.12, 0, 0, Math.PI * 2); g.fill();
-        g.fillStyle = '#f2b129'; g.fillRect(m - 2, s * 0.3, 4, s * 0.38);
-        g.fillStyle = '#ff7c94'; g.beginPath(); g.moveTo(m, s * 0.16); g.lineTo(s * 0.2, s * 0.4); g.lineTo(s * 0.8, s * 0.4); g.closePath(); g.fill();
-        g.strokeStyle = '#f2b129'; g.lineWidth = 3; g.beginPath(); g.arc(m, s * 0.84, s * 0.08, 0, Math.PI * 2); g.stroke();
+        // Miniature 3D mint-ceramic carousel music box with golden pull-ring!
+        g.strokeStyle = '#e59d14'; g.lineWidth = s * 0.045;
+        g.beginPath(); g.arc(m, s * 0.82, s * 0.075, 0, Math.PI * 2); g.stroke();
+        const pl = g.createLinearGradient(s * 0.18, s * 0.58, s * 0.82, s * 0.76);
+        pl.addColorStop(0, '#fff9ee'); pl.addColorStop(0.55, '#d5f2e1'); pl.addColorStop(1, '#98cfb1');
+        g.fillStyle = pl; g.beginPath(); g.ellipse(m, s * 0.67, s * 0.34, s * 0.11, 0, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = '#f2b82e'; g.lineWidth = s * 0.022;
+        g.beginPath(); g.ellipse(m, s * 0.64, s * 0.32, s * 0.09, 0, 0, Math.PI * 2); g.stroke();
+        g.fillStyle = '#f2b129'; g.fillRect(m - s * 0.025, s * 0.32, s * 0.05, s * 0.33);
+        // Cute tiny colorful riders on plinth
+        g.fillStyle = '#ffd244'; g.beginPath(); g.arc(s * 0.34, s * 0.56, s * 0.055, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#49cc8c'; g.beginPath(); g.arc(s * 0.66, s * 0.56, s * 0.055, 0, Math.PI * 2); g.fill();
+        // Striped umbrella canopy
+        for (let k = 0; k < 4; k++) {
+          const x1 = s * (0.16 + k * 0.17), x2 = x1 + s * 0.17;
+          g.fillStyle = k % 2 === 0 ? '#ff7c94' : '#fff7e6';
+          g.beginPath(); g.moveTo(m, s * 0.17); g.lineTo(x1, s * 0.42); g.quadraticCurveTo((x1 + x2) / 2, s * 0.47, x2, s * 0.42); g.closePath(); g.fill();
+        }
+        const og = g.createRadialGradient(m - s * 0.02, s * 0.14, s * 0.01, m, s * 0.16, s * 0.065);
+        og.addColorStop(0, '#fff7cc'); og.addColorStop(0.5, '#ffd244'); og.addColorStop(1, '#cf8006');
+        g.fillStyle = og; g.beginPath(); g.arc(m, s * 0.16, s * 0.06, 0, Math.PI * 2); g.fill();
       }
     }
 
@@ -1643,7 +1804,7 @@
     TOYS.forEach((toy, idx) => {
       const btn = document.createElement('button');
       btn.type = 'button'; btn.className = 'tray-btn'; btn.dataset.idx = idx;
-      const ic = document.createElement('canvas'); ic.width = 80; ic.height = 80;
+      const ic = document.createElement('canvas'); ic.width = 128; ic.height = 128;
       drawToyIcon(ic, toy.id);
       const lbl = document.createElement('span'); lbl.className = 'tray-lbl'; lbl.textContent = toy.short;
       const chk = document.createElement('span'); chk.className = 'tray-check'; chk.textContent = '✓';
@@ -1653,7 +1814,7 @@
 
       const card = document.createElement('button');
       card.type = 'button'; card.className = 'book-card'; card.dataset.idx = idx;
-      const ic2 = document.createElement('canvas'); ic2.width = 116; ic2.height = 116;
+      const ic2 = document.createElement('canvas'); ic2.width = 128; ic2.height = 128;
       drawToyIcon(ic2, toy.id);
       card.append(ic2);
       const b = document.createElement('b'); b.textContent = toy.name;
@@ -1725,8 +1886,8 @@
     function toggleTheme() {
       app.night = !app.night;
       document.body.classList.toggle('night', app.night);
-      document.getElementById('themeBtn').textContent = app.night ? '☀' : '☾';
       document.getElementById('themeMeta').setAttribute('content', app.night ? '#232842' : '#fffefc');
+      syncToolIcons();
       audio.celesta(app.night ? 2 : 5, 0.11);
       saveState();
     }
@@ -1736,12 +1897,14 @@
       b.classList.toggle('is-accent', audio.on);
       b.classList.toggle('is-muted', !audio.on);
       b.setAttribute('aria-pressed', audio.on ? 'true' : 'false');
+      syncToolIcons();
       if (audio.on) audio.celesta(4, 0.12);
       saveState();
     }
     function toggleFocus() {
       app.focus = !app.focus;
       document.body.classList.toggle('focus', app.focus);
+      syncToolIcons();
       audio.plop(3);
     }
     function nextNoun() {
@@ -1769,6 +1932,7 @@
     document.getElementById('resetBtn').onclick = () => { audio.plop(0); resetCurrentToy(true); };
     document.getElementById('bookClose').onclick = () => document.getElementById('bookModal').close();
     document.getElementById('bookModal').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+    syncToolIcons();
 
     // Seamlessly upgrade to all 254 official CC0 Noun heads when served on the live Worker!
     if (location.protocol === 'https:' || location.protocol === 'http:') {
