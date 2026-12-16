@@ -292,6 +292,7 @@
       .tray-btn { width: 44px; height: 44px; }
       .tray-btn canvas { width: 34px; height: 34px; }
       .tray-lbl { display: none; }
+      .toast { top: calc(max(14px, env(safe-area-inset-top)) + 56px); font-size: 12px; padding: 6px 13px; }
     }
 
     dialog.book {
@@ -1456,7 +1457,7 @@
       for (let i = 0; i < 8; i++) {
         if (app.snap.cracked[i]) continue;
         const r = getSnapRect(i);
-        if (pt.x >= r.x && pt.x <= r.x + r.w && pt.y >= r.y && pt.y <= r.y + r.h) {
+        if (pt.x >= r.x - 8 && pt.x <= r.x + r.w + 8 && pt.y >= r.y - 8 && pt.y <= r.y + r.h + 8) {
           app.snap.cracked[i] = true;
           const cnt = app.snap.cracked.filter(Boolean).length;
           app.snap.pieces.push({
