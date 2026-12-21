@@ -54,6 +54,9 @@
       border: 1px solid var(--rule); color: var(--sage); background: var(--card);
       white-space: nowrap;
     }
+    @media (max-width: 620px) {
+      .topbar .pill { display: none; }
+    }
     .nav-actions { display: flex; gap: 6px; flex-shrink: 0; }
     .btn {
       appearance: none; border: 1px solid var(--rule); border-radius: 10px;
@@ -70,6 +73,9 @@
       background: var(--honey); color: #fffaf0; border-color: var(--honey);
     }
     .btn.primary:hover { background: #754b17; }
+    .card:focus-visible, .btn:focus-visible, .vb-btn:focus-visible, .back-link:focus-visible {
+      outline: 2px solid var(--honey); outline-offset: 2px;
+    }
 
     .hero {
       background: var(--card);
@@ -133,18 +139,17 @@
     .thumb-wrap { width: 100%; aspect-ratio: 4 / 5; background: #f2ecdc; overflow: hidden; }
     .grid.is-notes .thumb-wrap { aspect-ratio: 2 / 1; }
     .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .meta { padding: 9px 11px 11px; display: flex; flex-direction: column; gap: 2px; }
+    .meta { padding: 9px 10px 11px; display: flex; flex-direction: column; gap: 3px; }
     .meta-top {
       display: flex; justify-content: space-between; gap: 6px;
-      font-family: ui-monospace, monospace; font-size: 10px; color: var(--honey);
+      font-family: ui-monospace, monospace; font-size: 9.5px; color: var(--honey);
     }
     .meta-title {
-      font-size: 14.5px; font-weight: 700; color: var(--ink);
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      font-size: 13.5px; font-weight: 700; line-height: 1.24; color: var(--ink);
     }
     .meta-sub {
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 10.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      font-size: 10px; line-height: 1.3; color: var(--muted);
     }
 
     dialog.modal {
@@ -199,7 +204,7 @@
     </nav>
 
     <section class="hero">
-      <div class="kicker">Nouns Money · Storybook Edition (H01–H08)</div>
+      <div class="kicker">Nouns Money · 1926 Public Domain · CC0 (H01–H08)</div>
       <h1>Hundred Acre <em>Money.</em></h1>
       <p class="lede">Eight storybook plates and eight matching cream-rag companion art notes inspired by A. A. Milne &amp; E. H. Shepard’s 1926–1928 public-domain wood-and-meadow illustrations—each paired with one unique original CC0 whole Noun across all eight Nouns Money collections.</p>
       <div class="hero-links">
