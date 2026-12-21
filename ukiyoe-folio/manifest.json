@@ -1,0 +1,298 @@
+{
+  "schema": "pointcast.art-collection/v1",
+  "title": "Nouns Money — Edo Woodblock & Hansatsu Folio",
+  "url": "https://nouns-money-ukiyoe.mhoydich.workers.dev/",
+  "license": "CC0-1.0",
+  "notice": "Art edition · CC0.",
+  "description": "Eight Edo ukiyo-e woodblock posters and eight matching 2:1 hansatsu-inspired companion art notes inspired by 1830s–1850s public-domain Katsushika Hokusai & Utagawa Hiroshige woodblock prints, each paired with one unique original CC0 whole Noun across all eight Nouns Money collections.",
+  "source": "https://github.com/nounsDAO/nouns-monorepo/blob/ea52c35ddaffec148d05e4688f5ea6e9e76fee2f/packages/nouns-assets/src/image-data.json",
+  "sourceSHA256": "a03f22b7838b35fdf0332617c9b8e2b032eb26cf1632afbefb200fec64c4bc20",
+  "prints": [
+    {
+      "path": "posters.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 2035336,
+      "sha256": "c129e49c9970b2c8aec47a22d435d2ac1b85bcdf26ea84b80a65e846ae1bc163"
+    },
+    {
+      "path": "notes.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 1640027,
+      "sha256": "e600ef57526914457e88a6027f2eba9123e7284fe7cc37cb78c66a4fd44e697e"
+    }
+  ],
+  "items": [
+    {
+      "id": "U01",
+      "title": "Watch the great wave pass.",
+      "collection": "Good for Nothing",
+      "series": "Floating World Money",
+      "collectionStatus": "founding",
+      "plate": "PLATE I · OFF KANAGAWA",
+      "path": "art/U01.png",
+      "bytes": 1754946,
+      "sha256": "137b522fe56e2fc0eab9a8939f92619f6ca665f8d80a4adec4f495d53b142b54",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U01.png",
+        "bytes": 1316944,
+        "sha256": "a0d16e0b1d801fcfded699ca0dd8912d5ae9b9e52fbb4aca3740f4bbd249ac54",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-blue-sky",
+        "accessory-wave",
+        "head-wave",
+        "glasses-square-red"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1830s Japanese ukiyo-e woodblock print of a towering Prussian-blue cresting ocean wave curling into foamy spray with a distant snow-capped mountain under a dawn sky.",
+      "copy": [
+        "Prussian indigo rises, foams, and folds back into the bay.",
+        "Even the loudest tide leaves the distant snow peak unmoved."
+      ]
+    },
+    {
+      "id": "U02",
+      "title": "Lanterns on the rain bridge.",
+      "collection": "People Money",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE II · EVENING BRIDGE",
+      "path": "art/U02.png",
+      "bytes": 1873294,
+      "sha256": "33b57499cac9e9396558788a4d5f3473530d6522ad91bf649120a5121f726617",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U02.png",
+        "bytes": 1382747,
+        "sha256": "e43afb54d95d07aaf43d4b2516218d1000f023de8b021d680119c23d6c6bbba3",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-bluegrey",
+        "accessory-rain",
+        "head-fox",
+        "glasses-square-honey"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1850s Japanese ukiyo-e woodblock print of a curved timber bridge spanning an indigo river in silver evening rain lined with glowing vermilion paper lanterns.",
+      "copy": [
+        "Warm vermilion paper lamps strung across a twilight crossing.",
+        "One light shared in the rain makes the whole river passable."
+      ]
+    },
+    {
+      "id": "U03",
+      "title": "Carve the cherry woodblock.",
+      "collection": "Machine Money",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE III · THE CARVER'S DESK",
+      "path": "art/U03.png",
+      "bytes": 1856100,
+      "sha256": "74a72296fb816ccce99d3677a57fb7f9a4268ce9d64fd780d72d90f33e7e92e6",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U03.png",
+        "bytes": 1422514,
+        "sha256": "4407ce80b027982a56eb998c38bb1b4cf5f8d8fcc938229b48b2fbb10ea24d3d",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-peachy-a",
+        "accessory-none",
+        "head-paintbrush",
+        "glasses-square-black"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1840s Japanese ukiyo-e woodblock still life of a cedar printmaker workbench with a freshly carved wave woodblock, bamboo baren, inkstone, vermilion dish, and cherry blossoms outside a shoji window.",
+      "copy": [
+        "A bamboo baren, sumi inkstone, vermilion dish, and spring blossoms.",
+        "Good tools press a single patient carving into a hundred hands."
+      ]
+    },
+    {
+      "id": "U04",
+      "title": "Tea in the bamboo rain.",
+      "collection": "Not for Sale",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE IV · BAMBOO VERANDA",
+      "path": "art/U04.png",
+      "bytes": 1969714,
+      "sha256": "7ae11923ae80900d7f6f938360f644ed4c5b8ac1dd62c7df703310233f12dc07",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U04.png",
+        "bytes": 1474771,
+        "sha256": "ab33480e075a43834521488ae133c0ececfc1c97d761e742ae37a5414c1259c3",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-green",
+        "accessory-leaf",
+        "head-bonsai",
+        "glasses-deep-teal"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1850s Japanese ukiyo-e woodblock print of a weathered cedar veranda with a steaming ceramic teacup and cast-iron teapot overlooking emerald bamboo and a mossy stone basin in rain.",
+      "copy": [
+        "A dark ceramic cup steaming beside an iron pot on cedar boards.",
+        "Listen to the stone basin fill; nothing worth keeping is in a hurry."
+      ]
+    },
+    {
+      "id": "U05",
+      "title": "Koi beneath the maple leaves.",
+      "collection": "Small Change",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE V · AUTUMN POND",
+      "path": "art/U05.png",
+      "bytes": 1946382,
+      "sha256": "59a11a2bc55ffbffc2e811528d27938baa5333daf66f4d7992b0cf2bbf1da011",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U05.png",
+        "bytes": 1459302,
+        "sha256": "6bb6a510c00bf6af224b9a0b667caabe1f3a29f4aa92b95c9f2c13f531b2829a",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-red",
+        "accessory-yingyang",
+        "head-goldfish",
+        "glasses-square-yellow-orange-multi"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1840s Japanese ukiyo-e woodblock print looking down into a deep Prussian-indigo pond where vermilion, gold, and white koi glide beneath floating scarlet autumn maple leaves.",
+      "copy": [
+        "Bright orange and gold scales turning softly through indigo water.",
+        "Autumn leaves drift like pocket coins nobody needs to count."
+      ]
+    },
+    {
+      "id": "U06",
+      "title": "Send a crane on the wind.",
+      "collection": "The Chain Letter",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE VI · PINE CREST",
+      "path": "art/U06.png",
+      "bytes": 1902923,
+      "sha256": "d736eb87aa97503e0ef6d47cf31a35d8ef254521dfe56b89336ea2d073bbab89",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U06.png",
+        "bytes": 1432367,
+        "sha256": "516fd220822578b27a804186f52bac7fe31b6a9615fadf46b6f2b174640e038f",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-orange",
+        "accessory-bird-flying",
+        "head-fan",
+        "glasses-square-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1830s Japanese ukiyo-e woodblock print of two white red-crowned cranes soaring across a persimmon-gold sunset sky above gnarled coastal pine branches and ivory mist.",
+      "copy": [
+        "Two red-crowned wings riding persimmon clouds above coastal pines.",
+        "Pass a good message eastward and let the open air carry it on."
+      ]
+    },
+    {
+      "id": "U07",
+      "title": "Snow on the mountain shrine.",
+      "collection": "The Offline Club",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE VII · CEDAR TORII",
+      "path": "art/U07.png",
+      "bytes": 2006538,
+      "sha256": "15a744f646fc8acfb2f96654962daf705a4e6c32905b7c12e095aeced3d97424",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U07.png",
+        "bytes": 1477910,
+        "sha256": "4190933b3e3d969a8fc44b7960b6cb1b61aca41197780c75b2e48fc22b6a0540",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-cold",
+        "accessory-moon-block",
+        "head-mountain-snowcap",
+        "glasses-square-blue"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1850s Japanese winter ukiyo-e woodblock print of a vermilion torii gate, stone lanterns, and tall dark cedars dusted in falling snow under an indigo crescent-moon twilight.",
+      "copy": [
+        "A vermilion gate, stone lanterns, and a silver crescent overhead.",
+        "Step beyond the cedars where fresh snow softens every sound."
+      ]
+    },
+    {
+      "id": "U08",
+      "title": "Dawn over the golden harbor.",
+      "collection": "Tomorrow Money",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "plate": "PLATE VIII · FIRST TIDE",
+      "path": "art/U08.png",
+      "bytes": 1668972,
+      "sha256": "8f9a1332c994ae8e5644dfa407ea424ecab2f2a19cfbe88a280c9ef7a1739f31",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/U08.png",
+        "bytes": 1275387,
+        "sha256": "bba067e17784aa2a4362b2115831201d26ee2cd3a64ccb4e56e2c6e1ae6fad75",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-gold",
+        "accessory-body-gradient-dawn",
+        "head-sailboat",
+        "glasses-square-teal"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1840s Japanese ukiyo-e woodblock print of three wooden sampan sailboats gliding across a calm turquoise-indigo bay toward a rising vermilion sun and distant violet headlands.",
+      "copy": [
+        "Three woven sails catching first light across a glass-calm bay.",
+        "Every quiet morning sets out fresh before the wind fills the canvas."
+      ]
+    }
+  ]
+}
