@@ -1,0 +1,298 @@
+{
+  "schema": "pointcast.art-collection/v1",
+  "title": "Nouns Money — Hundred Acre Money",
+  "url": "https://nouns-money-hundred-acre.mhoydich.workers.dev/",
+  "license": "CC0-1.0",
+  "notice": "Art edition · CC0.",
+  "description": "Eight storybook posters and matching 2:1 cream-rag companion art notes inspired by A. A. Milne & E. H. Shepard's 1926–1928 public-domain Hundred Acre Wood illustrations, each paired with one unique original CC0 whole Noun. Independent public-domain CC0 art edition; not affiliated with Disney.",
+  "source": "https://github.com/nounsDAO/nouns-monorepo/blob/ea52c35ddaffec148d05e4688f5ea6e9e76fee2f/packages/nouns-assets/src/image-data.json",
+  "sourceSHA256": "a03f22b7838b35fdf0332617c9b8e2b032eb26cf1632afbefb200fec64c4bc20",
+  "prints": [
+    {
+      "path": "posters.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 1826526,
+      "sha256": "4b7792af957a6d26fe7513ee19ccdb80a35c644d347e7730c0245058505591a6"
+    },
+    {
+      "path": "notes.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 1572529,
+      "sha256": "a905bb3c120794080289d952008d184ea73e6a9a3c74648c5a1efbd932e2bca0"
+    }
+  ],
+  "items": [
+    {
+      "id": "H01",
+      "title": "Doing nothing well.",
+      "collection": "Good for Nothing",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "founding",
+      "chapter": "CHAPTER I · THE BEECH LOG",
+      "path": "art/H01.png",
+      "bytes": 1816361,
+      "sha256": "c50ae70a7abb23541d2217a209832b54ce10d236137adddff8f0016d0effcde0",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H01.png",
+        "bytes": 1394307,
+        "sha256": "c59e3125a55c8c2a6f8efdd5030a4fea26da3c9736eb6377fb0021c2bc2edc38",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-teal-light",
+        "accessory-none",
+        "head-bear",
+        "glasses-square-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1926 pen-and-ink and watercolor storybook illustration of a classic golden stuffed teddy bear in a cream wool scarf sitting on a mossy oak log beside an earthenware honey pot and two bumblebees.",
+      "copy": [
+        "A mossy log, two busy bees, and nowhere urgent to be.",
+        "Sometimes the finest errand in the wood is sitting still."
+      ]
+    },
+    {
+      "id": "H02",
+      "title": "Two sticks, one stream.",
+      "collection": "People Money",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER II · THE WOODEN BRIDGE",
+      "path": "art/H02.png",
+      "bytes": 1981981,
+      "sha256": "de32467b578803114d9beb66b690bdedb82d232be73417c226e536b2f51598b3",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H02.png",
+        "bytes": 1501844,
+        "sha256": "1904cd1bbb861fc5f01d12f5afd42e68b3f76b2b7137cba6b8bc92af1ec4a697",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-gold",
+        "accessory-heart",
+        "head-rabbit",
+        "glasses-square-honey"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1926 pen-and-ink and watercolor storybook illustration of a weathered wooden footbridge over a clear woodland brook with two small sticks drifting beneath weeping willows.",
+      "copy": [
+        "Drop them on the upstream side and cross over to wait.",
+        "The best games require no scorekeeper and cost nothing to join."
+      ]
+    },
+    {
+      "id": "H03",
+      "title": "A little smudge of ink.",
+      "collection": "Machine Money",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER III · THE HOLLOW DESK",
+      "path": "art/H03.png",
+      "bytes": 1885443,
+      "sha256": "9ace52b21a052e5224cd74a9f7bda1adc3c6586ae4872f40391ed76ed8b1dc20",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H03.png",
+        "bytes": 1446747,
+        "sha256": "abb9dde7be90861431e1b5482f04af117be31642f112d11a79da232f7ef348d3",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-bege-crt",
+        "accessory-none",
+        "head-owl",
+        "glasses-square-pink-purple-multi"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1926 pen-and-ink and watercolor illustration of a cozy writing desk inside a hollow oak tree with an unrolled woodland map, brass compass, quill in an inkpot, and glowing beeswax candle.",
+      "copy": [
+        "A hand-drawn map, a brass compass, and a warm beeswax light.",
+        "Even a very small desk inside an oak tree can chart a whole world."
+      ]
+    },
+    {
+      "id": "H04",
+      "title": "Keep the honey jar.",
+      "collection": "Not for Sale",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER IV · THE SUNLIT LARDER",
+      "path": "art/H04.png",
+      "bytes": 1713930,
+      "sha256": "c2cd7f1decc92770245a2142fa99b7ff82b946d01a8174ab678fd5b0c879b000",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H04.png",
+        "bytes": 1317695,
+        "sha256": "0b1e95cc5bc1c9582b80a92751745f38bb27c978563f511166f68a17264db26e",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-grayscale-8",
+        "accessory-tie-purple-on-white",
+        "head-clover",
+        "glasses-square-orange"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1926 pen-and-ink and watercolor illustration of a sunlit wooden cottage shelf lined with golden-glazed stoneware honey jars and a chipped teacup of white clover.",
+      "copy": [
+        "Five glazed crocks on pine boards, white clover in a chipped cup.",
+        "Some shelves are stocked for friends who drop by around eleven."
+      ]
+    },
+    {
+      "id": "H05",
+      "title": "One small acorn.",
+      "collection": "Small Change",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER V · THE MOSSY STUMP",
+      "path": "art/H05.png",
+      "bytes": 1786666,
+      "sha256": "92fad52848258d4035c8a5f34e40a98a8e5476ee4d61646c38058dce1fde83cb",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H05.png",
+        "bytes": 1373680,
+        "sha256": "35dac08e27797101459aa083bcd35383d2cb3f90cc4bb04e7af6046c29993bbb",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-orange-yellow",
+        "accessory-none",
+        "head-mushroom",
+        "glasses-square-teal"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1926 pen-and-ink and watercolor illustration of a mossy oak tree stump holding three brown acorns, a knitted linen pouch, an autumn oak leaf, and a brass button.",
+      "copy": [
+        "Three acorns, one brass button, and a linen pouch on mossy bark.",
+        "A whole oak forest starts inside something that fits in your palm."
+      ]
+    },
+    {
+      "id": "H06",
+      "title": "Left by the oak door.",
+      "collection": "The Chain Letter",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER VI · THE ROOT POSTBOX",
+      "path": "art/H06.png",
+      "bytes": 1936612,
+      "sha256": "d2c5ec5f6b56f58cd55ab5099c1898c40f702f1f5aaec9d0c09ac66019111bae",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H06.png",
+        "bytes": 1507355,
+        "sha256": "e92b92811036b21d14ed084c4dba123cb005989b4082e64b17605c0b70fa13d7",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-peachy-a",
+        "accessory-heart",
+        "head-mailbox",
+        "glasses-square-green-blue-multi"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1926 pen-and-ink and watercolor illustration of a gnarled oak trunk with an arched wooden door, brass bell-pull, wooden postbox, twine-tied letter on stone steps, and bluebells.",
+      "copy": [
+        "A twine-tied envelope on stone steps, bluebells by the roots.",
+        "Ring the bell-pull if you like, or leave a note for tomorrow's walk."
+      ]
+    },
+    {
+      "id": "H07",
+      "title": "Walk to the far pines.",
+      "collection": "The Offline Club",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER VII · SIX PINE TREES",
+      "path": "art/H07.png",
+      "bytes": 1765283,
+      "sha256": "04eb8287f974f9ef4883185e5d3e0ae5d1f285e791aa96f05ede7111bfad728c",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H07.png",
+        "bytes": 1386372,
+        "sha256": "22f1b41758f8df63992ea96f162aa28433e6bb71cd11c833602e534a9acf82aa",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-darkbrown",
+        "accessory-wet-money",
+        "head-tiger",
+        "glasses-square-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "1926 pen-and-ink and watercolor illustration of a sandy hilltop footpath curving through golden heather toward six Scotch pines with two tiny storybook friends strolling together.",
+      "copy": [
+        "Six tall Scotch pines on a heather ridge and nowhere to rush.",
+        "Good company needs no map once the footpath climbs the hill."
+      ]
+    },
+    {
+      "id": "H08",
+      "title": "Follow the blue balloon.",
+      "collection": "Tomorrow Money",
+      "series": "Hundred Acre Money",
+      "collectionStatus": "concept",
+      "chapter": "CHAPTER VIII · THE OPEN MEADOW",
+      "path": "art/H08.png",
+      "bytes": 1573333,
+      "sha256": "c7e6f53fc0682c5d252cb4a90c2b43bf0642ec8290add70d092fbe45276ac41c",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/H08.png",
+        "bytes": 1240888,
+        "sha256": "55b7ec93f01f79e43178a717aa230443cad5f28d69198bd49814495a250cada7",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-cold",
+        "accessory-none",
+        "head-cloud",
+        "glasses-square-blue"
+      ],
+      "background": "#d5d7e1",
+      "alt": "1926 pen-and-ink and watercolor illustration of a pale sky-blue balloon floating gently upward on a curling string over rolling green Sussex hills and white clover.",
+      "copy": [
+        "A curling twine string drifting light as a summer wish.",
+        "Nobody can stay downhearted when looking up into an open sky."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f3e8" />
+  <title>Nouns Money — Hundred Acre Money (1926 Public Domain × CC0)</title>
+  <meta name="description" content="Eight storybook posters and eight matching 2:1 companion art notes inspired by A. A. Milne &amp; E. H. Shepard's 1926–1928 public-domain Hundred Acre Wood illustrations, paired with original CC0 whole Nouns." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nouns Money — Hundred Acre Money (H01–H08)" />
+  <meta property="og:description" content="8 public-domain 1926 storybook posters + 8 matching companion art notes × original CC0 whole Nouns." />
+  <meta property="og:image" content="./social.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --paper: #f7f3e8;
+      --paper-2: #efe8d5;
+      --card: #fdfbf5;
+      --ink: #32261c;
+      --muted: #6e5e4e;
+      --honey: #8c5c20;
+      --honey-soft: rgba(140, 92, 32, 0.14);
+      --sage: #2e5942;
+      --rule: #d8ccb4;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; min-height: 100%;
+      background: radial-gradient(120% 55% at 50% 0%, #fcf9f0 0%, var(--paper) 55%, var(--paper-2) 100%);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap {
+      width: min(1040px, 100%);
+      margin: 0 auto;
+      padding: max(14px, env(safe-area-inset-top)) 14px max(34px, env(safe-area-inset-bottom));
+      display: flex; flex-direction: column; gap: 15px;
+    }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .nav-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .back-link {
+      color: var(--honey); text-decoration: none; font-size: 12.5px; font-weight: 700; white-space: nowrap;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .pill {
+      font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em;
+      padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--rule); color: var(--sage); background: var(--card);
+      white-space: nowrap;
+    }
+    .nav-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .btn {
+      appearance: none; border: 1px solid var(--rule); border-radius: 10px;
+      background: var(--card); color: var(--ink); text-decoration: none;
+      padding: 7px 11px; font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      box-shadow: 0 1px 3px rgba(50, 38, 28, 0.06);
+      transition: transform .14s ease, border-color .16s ease, background .16s ease;
+    }
+    .btn:hover { border-color: var(--honey); background: #fffdf7; }
+    .btn:active { transform: scale(0.97); }
+    .btn.primary {
+      background: var(--honey); color: #fffaf0; border-color: var(--honey);
+    }
+    .btn.primary:hover { background: #754b17; }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 18px;
+      padding: 20px 18px 18px;
+      display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 10px 28px rgba(50, 38, 28, 0.07), inset 0 0 0 4px #fdfbf5, inset 0 0 0 5px #e6dcc7;
+    }
+    .kicker {
+      font-family: ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.14em;
+      color: var(--sage); text-transform: uppercase;
+    }
+    h1 {
+      margin: 2px 0 0; font-size: clamp(26px, 5.5vw, 40px); font-weight: 400; line-height: 1.08;
+      color: var(--ink);
+    }
+    h1 em { font-style: italic; color: var(--honey); }
+    .lede {
+      margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--muted); max-width: 68ch;
+    }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 4px; }
+
+    .view-bar {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px;
+      padding: 4px; border-radius: 14px;
+      background: rgba(50, 38, 28, 0.055);
+      border: 1px solid var(--rule);
+    }
+    .vb-btn {
+      appearance: none; border: 1px solid transparent; border-radius: 10px;
+      background: transparent; color: var(--muted);
+      padding: 9px 8px; font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px; font-weight: 700; cursor: pointer; transition: all .16s ease;
+    }
+    .vb-btn.is-on {
+      background: var(--card); color: var(--ink); border-color: var(--rule);
+      box-shadow: 0 2px 8px rgba(50, 38, 28, 0.08);
+    }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+    }
+    .grid.is-notes { grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+      .grid.is-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    }
+    .card {
+      appearance: none; border: 1px solid var(--rule); border-radius: 14px;
+      background: var(--card); padding: 0; overflow: hidden; text-align: left;
+      cursor: pointer; color: var(--ink);
+      display: flex; flex-direction: column;
+      box-shadow: 0 4px 14px rgba(50, 38, 28, 0.06);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px); border-color: var(--honey);
+      box-shadow: 0 12px 26px rgba(50, 38, 28, 0.11);
+    }
+    .thumb-wrap { width: 100%; aspect-ratio: 4 / 5; background: #f2ecdc; overflow: hidden; }
+    .grid.is-notes .thumb-wrap { aspect-ratio: 2 / 1; }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .meta { padding: 9px 11px 11px; display: flex; flex-direction: column; gap: 2px; }
+    .meta-top {
+      display: flex; justify-content: space-between; gap: 6px;
+      font-family: ui-monospace, monospace; font-size: 10px; color: var(--honey);
+    }
+    .meta-title {
+      font-size: 14.5px; font-weight: 700; color: var(--ink);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .meta-sub {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 10.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+
+    dialog.modal {
+      width: min(880px, calc(100vw - 18px)); max-height: 94vh;
+      border: 2px solid var(--rule); border-radius: 20px;
+      background: var(--card); color: var(--ink); padding: 0; overflow: hidden;
+      box-shadow: 0 24px 64px rgba(42, 30, 18, 0.32);
+    }
+    dialog.modal::backdrop { background: rgba(42, 32, 22, 0.62); backdrop-filter: blur(6px); }
+    .modal-shell { display: grid; grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto; }
+    @media (min-width: 740px) { .modal-shell { grid-template-columns: 1.15fr 0.85fr; } }
+    .modal-art { background: #efe8d5; padding: 12px; display: flex; align-items: center; justify-content: center; }
+    .modal-art img {
+      width: 100%; max-height: 75vh; object-fit: contain; border-radius: 8px; display: block;
+      box-shadow: 0 8px 24px rgba(50, 38, 28, 0.14);
+    }
+    .modal-info { padding: 15px 17px 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .m-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      border-bottom: 1px solid var(--rule); padding-bottom: 10px;
+      font-family: ui-monospace, monospace; font-size: 11px; color: var(--honey);
+    }
+    .m-chapter { font-family: ui-monospace, monospace; font-size: 11px; color: var(--sage); letter-spacing: 0.08em; margin-top: 10px; }
+    .m-title { margin: 5px 0 6px; font-size: 27px; font-weight: 400; }
+    .m-col { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: var(--muted); }
+    .m-copy { margin: 12px 0 0; font-size: 15px; line-height: 1.58; color: var(--ink); font-style: italic; }
+    .m-traits {
+      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule);
+      font-family: ui-monospace, monospace; font-size: 10.5px; line-height: 1.6; color: var(--muted);
+    }
+    .m-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+    .m-nav { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--rule); }
+
+    footer {
+      text-align: center; font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px; color: var(--muted); padding: 10px 6px 4px; line-height: 1.6;
+    }
+    footer a { color: var(--ink); text-underline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="topbar" aria-label="Nouns Money">
+      <div class="nav-left">
+        <a class="back-link" href="https://nouns-money-twenty-ways.mhoydich.workers.dev/">← All Posters</a>
+        <span class="pill">1926 PUBLIC DOMAIN · CC0</span>
+      </div>
+      <div class="nav-actions">
+        <button id="shuffleBtn" class="btn primary" type="button">✦ Random Chapter</button>
+        <a class="btn" href="./posters.pdf" target="_blank" rel="noopener">PDF ↓</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="kicker">Nouns Money · Storybook Edition (H01–H08)</div>
+      <h1>Hundred Acre <em>Money.</em></h1>
+      <p class="lede">Eight storybook plates and eight matching cream-rag companion art notes inspired by A. A. Milne &amp; E. H. Shepard’s 1926–1928 public-domain wood-and-meadow illustrations—each paired with one unique original CC0 whole Noun across all eight Nouns Money collections.</p>
+      <div class="hero-links">
+        <a class="btn" href="./posters.pdf" target="_blank" rel="noopener">↓ Print 8 Posters (8×10 PDF)</a>
+        <a class="btn" href="./notes.pdf" target="_blank" rel="noopener">↓ Print 8 Art Notes (2-up Letter)</a>
+        <a class="btn" href="./manifest.json" download="hundred-acre-manifest.json">Manifest ↓</a>
+        <a class="btn" href="https://nouns-money-plop.mhoydich.workers.dev/" target="_blank" rel="noopener">✦ Mint Toys ↗</a>
+      </div>
+    </section>
+
+    <div class="view-bar" role="tablist" aria-label="Switch Format">
+      <button class="vb-btn is-on" type="button" data-view="posters">8 Storybook Posters (4:5)</button>
+      <button class="vb-btn" type="button" data-view="notes">8 Companion Art Notes (2:1)</button>
+    </div>
+
+    <section id="grid" class="grid" aria-label="Hundred Acre Money Gallery"></section>
+
+    <footer>
+      <strong>Good for Nothing</strong> is the founding collection. The other seven are concepts. Inspired by A. A. Milne &amp; E. H. Shepard’s 1926–1928 public-domain works, paired with original <a href="https://nouns.wtf" target="_blank" rel="noopener">CC0 Nouns</a> traits. Independent CC0 art edition; not affiliated with Disney. Art edition · CC0 · mh.
+    </footer>
+  </main>
+
+  <dialog id="modal" class="modal" aria-labelledby="mTitle">
+    <div class="modal-shell">
+      <div class="modal-art"><img id="mImg" alt="" /></div>
+      <div class="modal-info">
+        <div>
+          <div class="m-bar">
+            <span id="mSlug">H01 · CHAPTER 01 OF 08</span>
+            <button id="mClose" class="btn" type="button">Close ×</button>
+          </div>
+          <div id="mChapter" class="m-chapter"></div>
+          <h2 id="mTitle" class="m-title"></h2>
+          <div id="mCol" class="m-col"></div>
+          <p id="mCopy" class="m-copy"></p>
+          <div id="mTraits" class="m-traits"></div>
+          <div class="m-actions">
+            <a id="mSave" class="btn primary" download>Save Full PNG ↓</a>
+            <button id="mToggle" class="btn" type="button">View 2:1 Art Note</button>
+            <button id="mShare" class="btn" type="button">Copy Link</button>
+          </div>
+        </div>
+        <div class="m-nav">
+          <button id="mPrev" class="btn" type="button">← Prev</button>
+          <button id="mNext" class="btn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+  (() => {
+    const $ = id => document.getElementById(id);
+    let items = [], viewMode = 'posters', curIdx = 0, modalMode = 'posters', audioCtx = null;
+
+    function chime(freq = 523.25) {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o.type = 'sine'; o.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.001, now);
+        g.gain.linearRampToValueAtTime(0.075, now + 0.012);
+        g.gain.exponentialRampToValueAtTime(0.0005, now + 0.36);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(now); o.stop(now + 0.38);
+      } catch (_) {}
+    }
+
+    function renderGrid() {
+      const isNotes = viewMode === 'notes';
+      const grid = $('grid');
+      grid.classList.toggle('is-notes', isNotes);
+      grid.replaceChildren();
+      items.forEach((it, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'card';
+        const src = isNotes ? `./note-thumb/${it.id}.webp` : `./thumb/${it.id}.webp`;
+        btn.innerHTML = `
+          <div class="thumb-wrap">
+            <img src="${src}" alt="${it.title.replaceAll('"', '&quot;')}" width="${isNotes ? 768 : 576}" height="${isNotes ? 384 : 720}" loading="${idx < 4 ? 'eager' : 'lazy'}" decoding="async" />
+          </div>
+          <div class="meta">
+            <div class="meta-top"><span>${it.id}</span><span>${it.collection}</span></div>
+            <div class="meta-title">${it.title}</div>
+            <div class="meta-sub">${it.chapter}</div>
+          </div>`;
+        btn.onclick = () => openModal(idx, viewMode, true);
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderModalArt() {
+      const it = items[curIdx];
+      if (!it) return;
+      const isNotes = modalMode === 'notes';
+      const img = $('mImg');
+      img.src = isNotes ? `./note-thumb/${it.id}.webp` : `./thumb/${it.id}.webp`;
+      img.alt = it.alt || it.title;
+      const hi = new Image();
+      const target = isNotes ? `./${it.note.path}` : `./${it.path}`;
+      hi.onload = () => { if (items[curIdx]?.id === it.id && modalMode === (isNotes ? 'notes' : 'posters')) img.src = hi.src; };
+      hi.src = target;
+      $('mSave').href = target;
+      $('mSave').download = `Nouns-Money-Hundred-Acre-${it.id}${isNotes ? '-note' : '-poster'}.png`;
+      $('mToggle').textContent = isNotes ? 'View 4:5 Poster' : 'View 2:1 Art Note';
+      $('mCol').textContent = `${it.collection} · ${it.collectionStatus === 'founding' ? 'Founding collection' : 'Concept'} · ${isNotes ? '1920 × 960 Art Note PNG' : '1080 × 1350 Poster PNG'}`;
+    }
+
+    function openModal(idx, mode = viewMode, pushHash = false) {
+      curIdx = (idx + items.length) % items.length;
+      modalMode = mode;
+      const it = items[curIdx];
+      $('mSlug').textContent = `${it.id}  ·  CHAPTER 0${curIdx + 1} OF 0${items.length}`;
+      $('mChapter').textContent = it.chapter;
+      $('mTitle').textContent = it.title;
+      $('mCopy').textContent = (it.copy || []).join(' ');
+      $('mTraits').textContent = 'CC0 NOUN TRAITS · ' + (it.traits || []).join(' · ');
+      $('mShare').textContent = 'Copy Link';
+      renderModalArt();
+      if (pushHash) history.replaceState(null, '', '#' + it.id);
+      const dlg = $('modal');
+      if (!dlg.open) dlg.showModal();
+      chime(440 + curIdx * 42);
+    }
+
+    document.querySelectorAll('.vb-btn').forEach(b => {
+      b.onclick = () => {
+        viewMode = b.dataset.view;
+        document.querySelectorAll('.vb-btn').forEach(x => x.classList.toggle('is-on', x === b));
+        renderGrid();
+        chime(viewMode === 'notes' ? 587.33 : 493.88);
+      };
+    });
+
+    $('shuffleBtn').onclick = () => {
+      if (!items.length) return;
+      const next = (curIdx + 1 + Math.floor(Math.random() * (items.length - 1))) % items.length;
+      openModal(next, viewMode, true);
+    };
+    $('mToggle').onclick = () => { modalMode = modalMode === 'notes' ? 'posters' : 'notes'; renderModalArt(); chime(554.37); };
+    $('mPrev').onclick = () => openModal(curIdx - 1, modalMode, true);
+    $('mNext').onclick = () => openModal(curIdx + 1, modalMode, true);
+    $('mClose').onclick = () => { $('modal').close(); history.replaceState(null, '', location.pathname); };
+    $('modal').addEventListener('click', e => { if (e.target === e.currentTarget) $('mClose').click(); });
+    $('modal').addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') openModal(curIdx - 1, modalMode, true);
+      if (e.key === 'ArrowRight') openModal(curIdx + 1, modalMode, true);
+    });
+    $('mShare').onclick = async () => {
+      try { await navigator.clipboard.writeText(location.href); $('mShare').textContent = 'Copied ✓'; }
+      catch (_) { window.prompt('Copy link', location.href); }
+    };
+
+    fetch('./manifest.json')
+      .then(r => r.json())
+      .then(data => {
+        items = data.items || [];
+        renderGrid();
+        const h = (location.hash || '').replace(/^#/, '').toUpperCase();
+        if (h === 'NOTES') {
+          viewMode = 'notes';
+          document.querySelectorAll('.vb-btn').forEach(x => x.classList.toggle('is-on', x.dataset.view === 'notes'));
+          renderGrid();
+        } else if (h) {
+          const hit = items.findIndex(x => x.id === h);
+          if (hit >= 0) openModal(hit, 'posters', false);
+        }
+      });
+  })();
+  </script>
+</body>
+</html>
