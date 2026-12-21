@@ -1,0 +1,298 @@
+{
+  "schema": "pointcast.art-collection/v1",
+  "title": "Nouns Money \u2014 Floating World Money",
+  "url": "https://mhoydich.github.io/nouns-money-twenty-ways/floating-world/",
+  "license": "CC0-1.0",
+  "notice": "Art edition \u00b7 CC0.",
+  "description": "Eight Edo-tradition ukiyo-e & shin-hanga woodblock posters and matching 2:1 washi companion art notes inspired by 19th-century public-domain Japanese woodblock prints, each paired with one unique original CC0 whole Noun across all eight Nouns Money collections.",
+  "source": "https://github.com/nounsDAO/nouns-monorepo/blob/ea52c35ddaffec148d05e4688f5ea6e9e76fee2f/packages/nouns-assets/src/image-data.json",
+  "sourceSHA256": "a03f22b7838b35fdf0332617c9b8e2b032eb26cf1632afbefb200fec64c4bc20",
+  "prints": [
+    {
+      "path": "posters.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 1922042,
+      "sha256": "8afabc648d931d671c1a211e3d47c6614892139ffca0cff70b95f66bab1049fa"
+    },
+    {
+      "path": "notes.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 876171,
+      "sha256": "190343d4f14647c2f1e00f16cb9d908c054fc0b3361490ff33b79e207fe686a4"
+    }
+  ],
+  "items": [
+    {
+      "id": "F01",
+      "title": "Nothing to catch.",
+      "collection": "Good for Nothing",
+      "series": "Floating World Money",
+      "collectionStatus": "founding",
+      "chapter": "PLATE I \u00b7 THE QUIET WAVE",
+      "path": "art/F01.png",
+      "bytes": 1678901,
+      "sha256": "1d546b55e09138e94e64910ea78f3155f55668441f6a0529a89714a91493480d",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F01.png",
+        "bytes": 1167694,
+        "sha256": "4485e667e7e0c1a083ac807bf1cc20296cb0d6fa2f19b0de88ff3aeb75848c99",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-blue-sky",
+        "accessory-none",
+        "head-wave",
+        "glasses-square-red"
+      ],
+      "background": "#d5d7e1",
+      "alt": "19th-century Japanese ukiyo-e woodblock print of a tranquil rolling Prussian-blue ocean wave with curling white foam and a small empty wooden skiff drifting beneath cream clouds.",
+      "copy": [
+        "A wide indigo swell, white foam on mulberry paper.",
+        "You do not need a net to keep the sea."
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "A warm bowl shared.",
+      "collection": "People Money",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE II \u00b7 THE BRIDGE AT DUSK",
+      "path": "art/F02.png",
+      "bytes": 1916335,
+      "sha256": "6a588b9e059648b7ede5ccb078dc19d218054d532d468e3ab988abe85c17e010",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F02.png",
+        "bytes": 1306702,
+        "sha256": "1044108d0e338a672dc2b830666273b603ed42233263c2b5a29aed6fe9423bdc",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-gold",
+        "accessory-none",
+        "head-noodles",
+        "glasses-square-orange"
+      ],
+      "background": "#e1d7d5",
+      "alt": "19th-century Japanese shin-hanga woodblock print of a glowing vermilion paper lantern hanging over a cozy wooden noodle stall beside a curved timber footbridge in gentle evening rain.",
+      "copy": [
+        "Two stools under a paper lantern, steam rising into rain.",
+        "The richest table in town has room for one more."
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Turns while you sleep.",
+      "collection": "Machine Money",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE III \u00b7 THE WATERWHEEL",
+      "path": "art/F03.png",
+      "bytes": 2098290,
+      "sha256": "4196177d0f54d94029322c58705651c7a5e4c65aaee247b263a00d05307b29ca",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F03.png",
+        "bytes": 1400042,
+        "sha256": "840e096562ed1a9793411378a3d0c7ffed48397891a2985254c83a4d8d1a6b19",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-bege-crt",
+        "accessory-none",
+        "head-calculator",
+        "glasses-square-teal"
+      ],
+      "background": "#d5d7e1",
+      "alt": "19th-century Japanese ukiyo-e woodblock print of a cedar waterwheel mill turning beside a Prussian-blue mountain stream framed by autumn maple leaves and mossy stones.",
+      "copy": [
+        "Cedar paddles, cold river water, steady wooden gears.",
+        "Good tools work quietly so people can rest."
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Nobody owns the peak.",
+      "collection": "Not for Sale",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE IV \u00b7 THE SNOW PEAK",
+      "path": "art/F04.png",
+      "bytes": 1776909,
+      "sha256": "7c0e1b86c0424c9f2a7f888acb70cf1092b295aa21d148b1609b01ff21a7f519",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F04.png",
+        "bytes": 1243869,
+        "sha256": "22479f6c9e8e02dffbaf8987feca31f635ff91286796148e0fdfa481d4a19527",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-grayscale-8",
+        "accessory-none",
+        "head-mountain-snowcap",
+        "glasses-square-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "19th-century Japanese ukiyo-e woodblock print of a snow-capped conical mountain rising above bands of cream mist and dark pine treetops in persimmon-rose dawn light.",
+      "copy": [
+        "First light touches the snow before any shop opens.",
+        "The finest views have no velvet rope."
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "One bright ripple.",
+      "collection": "Small Change",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE V \u00b7 THE LOTUS POND",
+      "path": "art/F05.png",
+      "bytes": 1864295,
+      "sha256": "55fedc4e23dbe7276c175b4719df65fcc31255f47dc021919134ddeecd8e7f27",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F05.png",
+        "bytes": 1296408,
+        "sha256": "8b6a78b655990fd780c47a7b2c08e67e1d28f8489ef1c04093f41788fd41f662",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-orange-yellow",
+        "accessory-none",
+        "head-goldfish",
+        "glasses-square-blue"
+      ],
+      "background": "#d5d7e1",
+      "alt": "19th-century Japanese ukiyo-e woodblock print of a vermilion-and-cream fantail goldfish swimming beneath green lotus pads and a pale pink lotus blossom in a Prussian-blue pond.",
+      "copy": [
+        "A single vermilion goldfish turns beneath a green lily pad.",
+        "Small kindnesses travel all the way to the bank."
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "Folded and passed on.",
+      "collection": "The Chain Letter",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE VI \u00b7 THE PAPER CRANES",
+      "path": "art/F06.png",
+      "bytes": 1753385,
+      "sha256": "a4a21aee0bb90bc17caec84da6a9e7a6e3dcda27b3b4461658551bd40acadff2",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F06.png",
+        "bytes": 1238178,
+        "sha256": "5ebf56bd9efaeb2b6cf67a6da4f91d442827fad010ba6e153246807c33611c1a",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-peachy-a",
+        "accessory-none",
+        "head-crane",
+        "glasses-square-pink-purple-multi"
+      ],
+      "background": "#e1d7d5",
+      "alt": "19th-century Japanese ukiyo-e woodblock print of two white red-crowned cranes gliding across a cream-and-indigo morning sky above misty terraced hills and white plum blossoms.",
+      "copy": [
+        "A wish crease-folded from scrap paper and left on a sill.",
+        "It only works when you give it away."
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "No signal in the pines.",
+      "collection": "The Offline Club",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE VII \u00b7 THE CEDAR RAIN",
+      "path": "art/F07.png",
+      "bytes": 2058872,
+      "sha256": "92f43f5dc48b86a1f543ae916aa3b02e28a9c1bd6de2cc9980e1fe07fd116ecb",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F07.png",
+        "bytes": 1392588,
+        "sha256": "58e7439059d0c7aab3574efd8d79007764a4c1da6cd8d35a69581b4109876d6c",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-darkbrown",
+        "accessory-none",
+        "head-cat",
+        "glasses-square-frog-green"
+      ],
+      "background": "#d5d7e1",
+      "alt": "19th-century Japanese shin-hanga woodblock print of a calico cat sitting peacefully on a cedar veranda beside a steaming stoneware teacup overlooking a rain-swept bamboo garden.",
+      "copy": [
+        "Bamboo eaves, a stoneware teacup, and slant silver rain.",
+        "Leave the noise at the garden gate."
+      ]
+    },
+    {
+      "id": "F08",
+      "title": "Sailing by crescent.",
+      "collection": "Tomorrow Money",
+      "series": "Floating World Money",
+      "collectionStatus": "concept",
+      "chapter": "PLATE VIII \u00b7 THE FERRY MOON",
+      "path": "art/F08.png",
+      "bytes": 1763162,
+      "sha256": "a7492d3dffc45298160ba0ab45b4ca660e8498878792e8c9bad4fd3f99c4b4e7",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "note": {
+        "path": "note/F08.png",
+        "bytes": 1198556,
+        "sha256": "1e866c0088539684670fefc7d2f7a7446f9cad4c9ee38f738dbfaa952f5b8297",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "traits": [
+        "body-cold",
+        "accessory-none",
+        "head-moon",
+        "glasses-square-honey"
+      ],
+      "background": "#e1d7d5",
+      "alt": "19th-century Japanese shin-hanga woodblock print of a traditional wooden sailboat with a tall cream sail gliding over a calm moonlit Prussian-indigo bay beneath a golden crescent moon.",
+      "copy": [
+        "A wooden sail catches a quiet breeze across silver water.",
+        "Enough light for the next mile is enough."
+      ]
+    }
+  ]
+}
