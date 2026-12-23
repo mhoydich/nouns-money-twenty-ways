@@ -1,0 +1,207 @@
+{
+  "schema": "nouns-money.editions-index/v1",
+  "title": "Nouns Money — Live Editions & Progress Hub",
+  "updatedAt": "2026-12-23T18:30:00Z",
+  "license": "CC0-1.0",
+  "notice": "Art edition · CC0.",
+  "hubUrl": "https://nouns-money-twenty-ways.mhoydich.workers.dev/",
+  "repoUrl": "https://github.com/mhoydich/nouns-money-twenty-ways",
+  "totals": {
+    "editions": 6,
+    "posters": 60,
+    "artNotes": 40,
+    "printPdfs": 11,
+    "interactiveApps": 5
+  },
+  "interactiveApps": [
+    {
+      "slug": "museum-wing",
+      "title": "The CC0 Wing · 2.6× Curator's Loupe",
+      "url": "https://nouns-money-museum.mhoydich.workers.dev/",
+      "kind": "Museum Gallery + Optical Loupe"
+    },
+    {
+      "slug": "plop-mint",
+      "title": "Plop Mint · 6 Tactile CC0 Fidget Toys",
+      "url": "https://nouns-money-plop.mhoydich.workers.dev/",
+      "kind": "Interactive Toy Bench"
+    },
+    {
+      "slug": "ukiyoe-folio",
+      "title": "Edo Woodblock & Hansatsu Folio",
+      "url": "https://nouns-money-ukiyoe.mhoydich.workers.dev/",
+      "kind": "Interactive Gallery + Koto Audio"
+    },
+    {
+      "slug": "hundred-acre",
+      "title": "Hundred Acre Money (1926 Public Domain)",
+      "url": "https://nouns-money-hundred-acre.mhoydich.workers.dev/",
+      "kind": "Storybook Gallery"
+    },
+    {
+      "slug": "fortune-press",
+      "title": "2027 Prosperity Fortune Press",
+      "url": "https://nouns-money-fortune-press.mhoydich.workers.dev/",
+      "kind": "Digital Whisper Slot Press"
+    }
+  ],
+  "editions": [
+    {
+      "slug": "museum-wing",
+      "code": "M01–M08",
+      "shortTitle": "The CC0 Wing",
+      "title": "Nouns Money — The CC0 Wing (Real Museum Masterworks)",
+      "prefix": "museum-wing/",
+      "manifestPath": "museum-wing/manifest.json",
+      "liveUrl": "https://nouns-money-museum.mhoydich.workers.dev/",
+      "publishedDate": "2026-12-23",
+      "highlight": "8 real Met & Cleveland Museum of Art CC0 masterworks + 2.6× Curator's Loupe + gilded 2:1 admission notes",
+      "posterCount": 8,
+      "noteCount": 8,
+      "pdfCount": 2,
+      "manifestSha256": "424fd64a637cdc5a867428dfb81b4f97072d920ad4d4ebed14e51b4ac30f8493",
+      "prints": [
+        {
+          "path": "museum-wing/posters.pdf",
+          "bytes": 1616827,
+          "sha256": "c52335369e3fb263daef6ee1f93e3bf13127e2a71c9f1e87983bb4319a865274"
+        },
+        {
+          "path": "museum-wing/notes.pdf",
+          "bytes": 1369959,
+          "sha256": "f0b17ee941f6ed61b1fd42bb60f7c039d4f9aa68473ecff712b2eafca96b2260"
+        }
+      ]
+    },
+    {
+      "slug": "ukiyoe-folio",
+      "code": "U01–U08",
+      "shortTitle": "Edo Woodblock",
+      "title": "Nouns Money — Edo Woodblock & Hansatsu Folio",
+      "prefix": "ukiyoe-folio/",
+      "manifestPath": "ukiyoe-folio/manifest.json",
+      "liveUrl": "https://nouns-money-ukiyoe.mhoydich.workers.dev/",
+      "publishedDate": "2026-12-21",
+      "highlight": "8 1830s–1850s ukiyo-e woodblock plates + 8 Hansatsu 2:1 art notes + vermilion Noggles hanko seal",
+      "posterCount": 8,
+      "noteCount": 8,
+      "pdfCount": 2,
+      "manifestSha256": "cce00898de5000a524c1ba4b792be50f1ce763b8506434b1cad5150f35e2f98f",
+      "prints": [
+        {
+          "path": "ukiyoe-folio/posters.pdf",
+          "bytes": 2035336,
+          "sha256": "c129e49c9970b2c8aec47a22d435d2ac1b85bcdf26ea84b80a65e846ae1bc163"
+        },
+        {
+          "path": "ukiyoe-folio/notes.pdf",
+          "bytes": 1640027,
+          "sha256": "e600ef57526914457e88a6027f2eba9123e7284fe7cc37cb78c66a4fd44e697e"
+        }
+      ]
+    },
+    {
+      "slug": "floating-world",
+      "code": "F01–F08",
+      "shortTitle": "Floating World",
+      "title": "Nouns Money — Floating World Money",
+      "prefix": "floating-world/",
+      "manifestPath": "floating-world/manifest.json",
+      "liveUrl": "https://nouns-money-twenty-ways.mhoydich.workers.dev/#ed-floating-world",
+      "publishedDate": "2026-12-21",
+      "highlight": "8 ukiyo-e woodblock plates + 8 companion 2:1 art notes + 2 print-ready PDFs",
+      "posterCount": 8,
+      "noteCount": 8,
+      "pdfCount": 2,
+      "manifestSha256": "742a221a4cdb42779da768a583d75fecdcf2e975ae195c4e61f9cfe7fdc17a95",
+      "prints": [
+        {
+          "path": "floating-world/posters.pdf",
+          "bytes": 1922042,
+          "sha256": "8afabc648d931d671c1a211e3d47c6614892139ffca0cff70b95f66bab1049fa"
+        },
+        {
+          "path": "floating-world/notes.pdf",
+          "bytes": 876171,
+          "sha256": "190343d4f14647c2f1e00f16cb9d908c054fc0b3361490ff33b79e207fe686a4"
+        }
+      ]
+    },
+    {
+      "slug": "hundred-acre",
+      "code": "H01–H08",
+      "shortTitle": "Hundred Acre",
+      "title": "Nouns Money — Hundred Acre Money",
+      "prefix": "hundred-acre/",
+      "manifestPath": "hundred-acre/manifest.json",
+      "liveUrl": "https://nouns-money-hundred-acre.mhoydich.workers.dev/",
+      "publishedDate": "2026-12-21",
+      "highlight": "8 1926 A. A. Milne / E. H. Shepard–inspired storybook plates + 8 cream-rag 2:1 companion art notes",
+      "posterCount": 8,
+      "noteCount": 8,
+      "pdfCount": 2,
+      "manifestSha256": "38a6a5a9447489e2773cd8690e6140b90db302045ecf846ca7f88949fe4304e0",
+      "prints": [
+        {
+          "path": "hundred-acre/posters.pdf",
+          "bytes": 1826526,
+          "sha256": "4b7792af957a6d26fe7513ee19ccdb80a35c644d347e7730c0245058505591a6"
+        },
+        {
+          "path": "hundred-acre/notes.pdf",
+          "bytes": 1572529,
+          "sha256": "a905bb3c120794080289d952008d184ea73e6a9a3c74648c5a1efbd932e2bca0"
+        }
+      ]
+    },
+    {
+      "slug": "twenty-ways",
+      "code": "R01–R20",
+      "shortTitle": "Twenty Ways",
+      "title": "Nouns Money — Twenty Ways to Be Rich",
+      "prefix": "",
+      "manifestPath": "manifest.json",
+      "liveUrl": "https://nouns-money-twenty-ways.mhoydich.workers.dev/#ed-twenty-ways",
+      "publishedDate": "2026-12-14",
+      "highlight": "20 global vintage print & travel poster editions paired with 20 original CC0 whole Nouns",
+      "posterCount": 20,
+      "noteCount": 0,
+      "pdfCount": 1,
+      "manifestSha256": "72b19c550bcc3d1883110bce556d68bd6b2a4dce6b67c0f25113d6eeea16e8ca",
+      "prints": [
+        {
+          "path": "posters.pdf",
+          "bytes": 4700824,
+          "sha256": "d099ca3dba784bf0891f8d80c2ab74cbf872dcb6ecb1060e916df5802f0c27cb"
+        }
+      ]
+    },
+    {
+      "slug": "prosperity-press",
+      "code": "W01–W08",
+      "shortTitle": "Prosperity Press",
+      "title": "Nouns Money — Prosperity Press (Library of Congress)",
+      "prefix": "prosperity-press/",
+      "manifestPath": "prosperity-press/manifest.json",
+      "liveUrl": "https://nouns-money-fortune-press.mhoydich.workers.dev/",
+      "publishedDate": "2026-12-13",
+      "highlight": "8 Library of Congress archival engravings + 8 engraved 2:1 companion art notes + 2027 Digital Whisper Press",
+      "posterCount": 8,
+      "noteCount": 8,
+      "pdfCount": 2,
+      "manifestSha256": "6cdce32abed51be81272f0cd05f360c51aad4f8e29bd7fc6aaa167d64d3793fb",
+      "prints": [
+        {
+          "path": "prosperity-press/posters.pdf",
+          "bytes": 2003989,
+          "sha256": "f9fd43cf8f8ebbd9ccdf4c779966933e5eb76a6dae5ffb20d5152da7d73706cc"
+        },
+        {
+          "path": "prosperity-press/notes.pdf",
+          "bytes": 1719799,
+          "sha256": "7889ec2a111790a92cbb63f01f09e1bee1edd70beef939ce38244a63a5903ccd"
+        }
+      ]
+    }
+  ]
+}
