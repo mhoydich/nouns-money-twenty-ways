@@ -166,14 +166,13 @@
     }
     .loupe-panel.is-on { display: flex; }
     .loupe-strip {
-      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 4px;
-      scrollbar-width: thin;
+      display: flex; flex-wrap: wrap; gap: 6px;
     }
     .loupe-chip {
       appearance: none; border: 1px solid var(--rule); border-radius: 10px;
-      background: var(--wall-2); color: var(--muted); padding: 7px 10px;
+      background: var(--wall-2); color: var(--muted); padding: 6px 9px;
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 11px; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0;
+      font-size: 11px; font-weight: 700; cursor: pointer; white-space: nowrap;
     }
     .loupe-chip.is-on { background: rgba(212, 176, 100, 0.16); color: var(--brass-hi); border-color: var(--brass); }
     .loupe-layout { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: start; }
@@ -410,6 +409,13 @@
       lens.style.backgroundPosition = `${-(cx * bw - 73)}px ${-(cy * bh - 73)}px`;
     }
 
+    function shortArtist(name) {
+      if (name.includes('Bruegel')) return 'Bruegel';
+      if (name.includes('van Gogh')) return 'Van Gogh';
+      if (name.includes('Turner')) return 'Turner';
+      return name.split(' ').slice(-1)[0];
+    }
+
     function renderLoupe() {
       const it = items[loupeIdx];
       if (!it) return;
@@ -419,7 +425,7 @@
         const c = document.createElement('button');
         c.type = 'button';
         c.className = 'loupe-chip' + (i === loupeIdx ? ' is-on' : '');
-        c.textContent = `${x.id} · ${x.provenance.artist.split(' ').slice(-1)[0]}`;
+        c.textContent = `${x.id} · ${shortArtist(x.provenance.artist)}`;
         c.addEventListener('click', () => { loupeIdx = i; galleryChime(i); renderLoupe(); });
         strip.appendChild(c);
       });
@@ -472,10 +478,11 @@
         btn.className = 'card';
         btn.setAttribute('aria-label', `${it.id} ${it.title}`);
         const src = viewMode === 'notes' ? `./note-thumb/${it.id}.webp` : `./thumb/${it.id}.webp`;
+        const instBadge = it.provenance.institutionShort.includes('Cleveland') ? 'Cleveland CMA' : it.provenance.institutionShort;
         btn.innerHTML = `
           <div class="thumb-wrap"><img src="${src}" alt="${it.alt.replace(/"/g, '&quot;')}" loading="${idx < 4 ? 'eager' : 'lazy'}" /></div>
           <div class="meta">
-            <div class="meta-top"><span>${it.id}</span><span>${it.provenance.institutionShort}</span></div>
+            <div class="meta-top"><span>${it.id}</span><span>${instBadge}</span></div>
             <div class="meta-title">${it.title}</div>
             <div class="meta-sub">${it.provenance.artist} (${it.provenance.date}) · ${it.collection}</div>
           </div>`;
