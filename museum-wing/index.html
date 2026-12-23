@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e1015" />
+  <title>Nouns Money — The CC0 Wing (Real Museum Art × CC0 Nouns)</title>
+  <meta name="description" content="Eight authentic open-access CC0 public-domain museum masterpieces from The Met and Cleveland Museum of Art paired with original CC0 whole Nouns, gilded admission art notes, and an interactive Curator's Loupe." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nouns Money — The CC0 Wing (M01–M08)" />
+  <meta property="og:description" content="Real Met &amp; Cleveland Museum of Art CC0 masterpieces × original CC0 whole Nouns + interactive Curator's Loupe." />
+  <meta property="og:image" content="./social.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --wall: #0e1015;
+      --wall-2: #151922;
+      --card: #161a22;
+      --card-2: #1d222c;
+      --ivory: #f4efe4;
+      --muted: #a69f92;
+      --brass: #d4b064;
+      --brass-hi: #ebd08d;
+      --brass-dim: rgba(212, 176, 100, 0.30);
+      --rule: rgba(212, 176, 100, 0.24);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; min-height: 100%;
+      background:
+        radial-gradient(90% 42% at 50% 0%, rgba(212, 176, 100, 0.11) 0%, rgba(14, 16, 21, 0) 68%),
+        linear-gradient(180deg, #10131a 0%, var(--wall) 55%, #090b0e 100%);
+      color: var(--ivory);
+      font-family: Georgia, "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap {
+      width: min(1060px, 100%);
+      margin: 0 auto;
+      padding: max(14px, env(safe-area-inset-top)) 14px max(36px, env(safe-area-inset-bottom));
+      display: flex; flex-direction: column; gap: 15px;
+    }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .nav-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .back-link {
+      color: var(--brass-hi); text-decoration: none; font-size: 12.5px; font-weight: 700; white-space: nowrap;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .pill {
+      font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em;
+      padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--rule); color: var(--brass); background: rgba(212, 176, 100, 0.08);
+      white-space: nowrap;
+    }
+    @media (max-width: 660px) { .topbar .pill { display: none; } }
+    .nav-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .btn {
+      appearance: none; border: 1px solid var(--rule); border-radius: 10px;
+      background: var(--card); color: var(--ivory); text-decoration: none;
+      padding: 7px 11px; font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+      transition: transform .14s ease, border-color .16s ease, background .16s ease;
+    }
+    .btn:hover { border-color: var(--brass); background: var(--card-2); }
+    .btn:active { transform: scale(0.97); }
+    .btn.primary {
+      background: linear-gradient(180deg, #deb96e 0%, #bd9547 100%);
+      color: #14110b; border-color: #ebd08d;
+    }
+    .btn.primary:hover { filter: brightness(1.06); }
+    .card:focus-visible, .btn:focus-visible, .vb-btn:focus-visible, .back-link:focus-visible, .loupe-chip:focus-visible {
+      outline: 2px solid var(--brass-hi); outline-offset: 2px;
+    }
+
+    .hero {
+      position: relative;
+      background: linear-gradient(160deg, #171b24 0%, #12151c 100%);
+      border: 1px solid var(--brass-dim);
+      border-radius: 18px;
+      padding: 20px 18px 18px;
+      display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48), inset 0 0 0 4px #12151c, inset 0 0 0 5px rgba(212, 176, 100, 0.22);
+    }
+    .hero-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .brass-seal {
+      flex-shrink: 0; width: 42px; height: 42px; border-radius: 999px;
+      background: radial-gradient(circle at 35% 30%, #f0d796 0%, #c69d4c 65%, #8a692b 100%);
+      display: grid; place-items: center;
+      box-shadow: 0 4px 16px rgba(212, 176, 100, 0.28);
+    }
+    .kicker {
+      font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: 0.14em;
+      color: var(--brass); text-transform: uppercase;
+    }
+    h1 {
+      margin: 4px 0 0; font-size: clamp(26px, 5.5vw, 40px); font-weight: 400; line-height: 1.08;
+      color: var(--ivory);
+    }
+    h1 em { font-style: italic; color: var(--brass-hi); }
+    .lede {
+      margin: 0; font-size: 14.5px; line-height: 1.56; color: var(--muted); max-width: 70ch;
+    }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 4px; }
+
+    .view-bar {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px;
+      padding: 4px; border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--rule);
+    }
+    .vb-btn {
+      appearance: none; border: 1px solid transparent; border-radius: 10px;
+      background: transparent; color: var(--muted);
+      padding: 9px 6px; font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px; font-weight: 700; cursor: pointer; transition: all .16s ease;
+    }
+    .vb-btn.is-on {
+      background: var(--card-2); color: var(--brass-hi); border-color: var(--brass-dim);
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .grid.is-notes { grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+      .grid.is-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    }
+    .card {
+      appearance: none; border: 1px solid var(--rule); border-radius: 14px;
+      background: var(--card); padding: 0; overflow: hidden; text-align: left;
+      cursor: pointer; color: var(--ivory);
+      display: flex; flex-direction: column;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px); border-color: var(--brass);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(212, 176, 100, 0.25);
+    }
+    .thumb-wrap { width: 100%; aspect-ratio: 4 / 5; background: #0c0e12; overflow: hidden; }
+    .grid.is-notes .thumb-wrap { aspect-ratio: 2 / 1; }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .meta { padding: 9px 10px 11px; display: flex; flex-direction: column; gap: 3px; }
+    .meta-top {
+      display: flex; justify-content: space-between; gap: 6px;
+      font-family: ui-monospace, monospace; font-size: 9.5px; color: var(--brass);
+    }
+    .meta-title { font-size: 13.5px; font-weight: 700; line-height: 1.24; color: var(--ivory); }
+    .meta-sub {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 10.5px; line-height: 1.32; color: var(--muted);
+    }
+
+    /* Curator's Loupe Interactive Bench */
+    .loupe-panel {
+      display: none; flex-direction: column; gap: 14px;
+      background: var(--card); border: 1px solid var(--rule); border-radius: 18px;
+      padding: 16px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
+    }
+    .loupe-panel.is-on { display: flex; }
+    .loupe-strip {
+      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 4px;
+      scrollbar-width: thin;
+    }
+    .loupe-chip {
+      appearance: none; border: 1px solid var(--rule); border-radius: 10px;
+      background: var(--wall-2); color: var(--muted); padding: 7px 10px;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11px; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0;
+    }
+    .loupe-chip.is-on { background: rgba(212, 176, 100, 0.16); color: var(--brass-hi); border-color: var(--brass); }
+    .loupe-layout { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: start; }
+    @media (min-width: 760px) { .loupe-layout { grid-template-columns: 1.15fr 0.85fr; } }
+    .loupe-stage {
+      position: relative; width: 100%; aspect-ratio: 1 / 1;
+      border-radius: 12px; overflow: hidden; border: 2px solid var(--brass);
+      background: #090b0f; cursor: crosshair; touch-action: none; user-select: none;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .loupe-stage img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+    .loupe-lens {
+      position: absolute; width: 146px; height: 146px; border-radius: 999px;
+      border: 3px solid var(--brass-hi);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65), inset 0 0 0 2px rgba(20, 17, 11, 0.65), inset 0 0 18px rgba(255, 240, 200, 0.14);
+      pointer-events: none; background-repeat: no-repeat;
+      transform: translate(-50%, -50%);
+      left: 50%; top: 50%;
+    }
+    .loupe-hint {
+      position: absolute; left: 10px; bottom: 10px;
+      font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: 0.06em;
+      background: rgba(14, 16, 21, 0.82); color: var(--brass-hi);
+      border: 1px solid var(--rule); border-radius: 999px; padding: 4px 10px;
+      pointer-events: none;
+    }
+    .plaque {
+      background: linear-gradient(160deg, #1b1f29 0%, #14171f 100%);
+      border: 1px solid var(--brass-dim); border-radius: 14px; padding: 15px;
+      display: flex; flex-direction: column; gap: 9px;
+    }
+    .plaque-acc {
+      font-family: ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.1em; color: var(--brass);
+    }
+    .plaque-title { margin: 0; font-size: 22px; font-weight: 400; color: var(--ivory); }
+    .plaque-artist { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; color: var(--brass-hi); font-weight: 600; }
+    .plaque-meta { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; line-height: 1.5; color: var(--muted); }
+    .plaque-quote { margin: 4px 0 0; font-size: 14.5px; line-height: 1.55; font-style: italic; color: var(--ivory); }
+    .plaque-traits {
+      font-family: ui-monospace, monospace; font-size: 10.5px; color: var(--muted);
+      border-top: 1px solid var(--rule); padding-top: 9px; line-height: 1.55;
+    }
+    .plaque-actions { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 4px; }
+
+    dialog.modal {
+      width: min(880px, calc(100vw - 18px)); max-height: 94vh;
+      border: 1px solid var(--brass); border-radius: 18px;
+      background: var(--card); color: var(--ivory); padding: 0; overflow: hidden;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.72);
+    }
+    dialog.modal::backdrop { background: rgba(7, 9, 13, 0.78); backdrop-filter: blur(7px); }
+    .modal-shell { display: grid; grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto; }
+    @media (min-width: 740px) { .modal-shell { grid-template-columns: 1.15fr 0.85fr; } }
+    .modal-art { background: #0a0c10; padding: 12px; display: flex; align-items: center; justify-content: center; }
+    .modal-art img {
+      width: 100%; max-height: 75vh; object-fit: contain; border-radius: 8px; display: block;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .modal-info { padding: 15px 17px 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .m-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      border-bottom: 1px solid var(--rule); padding-bottom: 10px;
+      font-family: ui-monospace, monospace; font-size: 11px; color: var(--brass);
+    }
+    .m-gal { font-family: ui-monospace, monospace; font-size: 10.5px; color: var(--brass-hi); letter-spacing: 0.08em; margin-top: 10px; }
+    .m-title { margin: 5px 0 6px; font-size: 26px; font-weight: 400; color: var(--ivory); }
+    .m-col { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .m-copy { margin: 11px 0 0; font-size: 15px; line-height: 1.56; color: var(--ivory); font-style: italic; }
+    .m-prov {
+      margin-top: 11px; padding: 9px 10px; border-radius: 10px;
+      background: rgba(212, 176, 100, 0.07); border: 1px solid var(--rule);
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11.5px; line-height: 1.5; color: var(--muted);
+    }
+    .m-prov a { color: var(--brass-hi); }
+    .m-traits {
+      margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--rule);
+      font-family: ui-monospace, monospace; font-size: 10.5px; line-height: 1.6; color: var(--muted);
+    }
+    .m-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }
+    .m-nav { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--rule); }
+
+    footer {
+      text-align: center; font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px; color: var(--muted); padding: 10px 6px 4px; line-height: 1.6;
+    }
+    footer a { color: var(--brass-hi); text-underline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="topbar" aria-label="Nouns Money">
+      <div class="nav-left">
+        <a class="back-link" href="https://nouns-money-twenty-ways.mhoydich.workers.dev/">← All Posters</a>
+        <span class="pill">MET &amp; CMA OPEN ACCESS · CC0</span>
+      </div>
+      <div class="nav-actions">
+        <button id="shuffleBtn" class="btn primary" type="button">✦ Curator’s Pick</button>
+        <a class="btn" href="./posters.pdf" target="_blank" rel="noopener">PDF ↓</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-head">
+        <div>
+          <div class="kicker">Nouns Money · Real Open-Access Museum Masterworks · CC0 (M01–M08)</div>
+          <h1>The CC0 <em>Wing.</em></h1>
+        </div>
+        <div class="brass-seal" aria-hidden="true" title="Nouns Money Museum Seal">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="8" width="8" height="8" stroke="#15120b" stroke-width="2"/>
+            <rect x="6" y="10" width="3" height="4" fill="#15120b"/>
+            <rect x="14" y="8" width="8" height="8" stroke="#15120b" stroke-width="2"/>
+            <rect x="18" y="10" width="3" height="4" fill="#15120b"/>
+            <line x1="10" y1="12" x2="14" y2="12" stroke="#15120b" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+      <p class="lede">Eight authentic public-domain masterworks sourced directly from <strong>The Metropolitan Museum of Art</strong> and <strong>The Cleveland Museum of Art</strong> Open Access collections—Monet, Bruegel, Emmoser, Van Gogh, Bosschaert, Fragonard, Friedrich &amp; Turner—paired with original CC0 whole Nouns, gilded 2:1 museum admission art notes, and an interactive <strong>Curator’s Loupe</strong>.</p>
+      <div class="hero-links">
+        <a class="btn" href="./posters.pdf" target="_blank" rel="noopener">↓ Print 8 Posters (8×10 PDF)</a>
+        <a class="btn" href="./notes.pdf" target="_blank" rel="noopener">↓ Print 8 Admission Notes (2-up Letter)</a>
+        <a class="btn" href="./manifest.json" download="museum-wing-manifest.json">Manifest ↓</a>
+        <a class="btn" href="https://nouns-money-ukiyoe.mhoydich.workers.dev/" target="_blank" rel="noopener">Edo Woodblock ↗</a>
+        <a class="btn" href="https://nouns-money-hundred-acre.mhoydich.workers.dev/" target="_blank" rel="noopener">Hundred Acre ↗</a>
+      </div>
+    </section>
+
+    <div class="view-bar" role="tablist" aria-label="Exhibition Views">
+      <button class="vb-btn is-on" type="button" data-view="posters">8 Gallery Plates</button>
+      <button class="vb-btn" type="button" data-view="notes">8 Admission Notes</button>
+      <button class="vb-btn" type="button" data-view="loupe">✦ Curator’s Loupe</button>
+    </div>
+
+    <section id="grid" class="grid" aria-label="The CC0 Wing Gallery"></section>
+
+    <section id="loupePanel" class="loupe-panel" aria-label="Interactive Curator's Loupe">
+      <div id="loupeStrip" class="loupe-strip"></div>
+      <div class="loupe-layout">
+        <div id="loupeStage" class="loupe-stage">
+          <img id="loupeImg" alt="" />
+          <div id="loupeLens" class="loupe-lens"></div>
+          <div class="loupe-hint">DRAG OR TOUCH TO INSPECT BRUSHWORK (2.6×)</div>
+        </div>
+        <div class="plaque">
+          <div id="pAcc" class="plaque-acc"></div>
+          <h2 id="pTitle" class="plaque-title"></h2>
+          <div id="pArtist" class="plaque-artist"></div>
+          <div id="pMeta" class="plaque-meta"></div>
+          <p id="pQuote" class="plaque-quote"></p>
+          <div id="pTraits" class="plaque-traits"></div>
+          <div class="plaque-actions">
+            <button id="pOpenPoster" class="btn primary" type="button">Inspect Exhibition Plate</button>
+            <a id="pCatalog" class="btn" target="_blank" rel="noopener">Museum Catalog ↗</a>
+            <a id="pSaveNote" class="btn" download>Save 2:1 Ticket PNG ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <strong>Good for Nothing</strong> is the founding collection. The other seven are concepts. Masterworks sourced from Open Access CC0 collections at <a href="https://www.metmuseum.org/about-the-met/policies-and-documents/open-access" target="_blank" rel="noopener">The Metropolitan Museum of Art</a> and <a href="https://www.clevelandart.org/open-access" target="_blank" rel="noopener">The Cleveland Museum of Art</a>, paired with original <a href="https://nouns.wtf" target="_blank" rel="noopener">CC0 Nouns</a> traits. Art edition · CC0 · mh.
+    </footer>
+  </main>
+
+  <dialog id="modal" class="modal" aria-labelledby="mTitle">
+    <div class="modal-shell">
+      <div class="modal-art"><img id="mImg" alt="" /></div>
+      <div class="modal-info">
+        <div>
+          <div class="m-bar">
+            <span id="mSlug">M01 · GALLERY 01 OF 08</span>
+            <button id="mClose" class="btn" type="button">Close ×</button>
+          </div>
+          <div id="mGal" class="m-gal"></div>
+          <h2 id="mTitle" class="m-title"></h2>
+          <div id="mCol" class="m-col"></div>
+          <p id="mCopy" class="m-copy"></p>
+          <div id="mProv" class="m-prov"></div>
+          <div id="mTraits" class="m-traits"></div>
+          <div class="m-actions">
+            <a id="mSave" class="btn primary" download>Save Full PNG ↓</a>
+            <button id="mToggle" class="btn" type="button">View 2:1 Admission Note</button>
+            <button id="mLoupeBtn" class="btn" type="button">✦ Open Loupe</button>
+            <button id="mShare" class="btn" type="button">Copy Link</button>
+          </div>
+        </div>
+        <div class="m-nav">
+          <button id="mPrev" class="btn" type="button">← Prev</button>
+          <button id="mNext" class="btn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+  (() => {
+    const $ = id => document.getElementById(id);
+    let items = [], viewMode = 'posters', curIdx = 0, modalMode = 'posters', loupeIdx = 0, audioCtx = null;
+
+    // Warm resonant museum gallery chord chime
+    const NOTES = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25];
+    function galleryChime(idx = 0) {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const f = NOTES[idx % NOTES.length];
+        const t = audioCtx.currentTime;
+        const o1 = audioCtx.createOscillator(), o2 = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o1.type = 'sine'; o2.type = 'triangle';
+        o1.frequency.setValueAtTime(f, t);
+        o2.frequency.setValueAtTime(f * 1.5, t);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.055, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.65);
+        o1.connect(g); o2.connect(g); g.connect(audioCtx.destination);
+        o1.start(t); o2.start(t); o1.stop(t + 0.7); o2.stop(t + 0.7);
+      } catch (_) {}
+    }
+
+    function setLoupePos(rx, ry) {
+      const stage = $('loupeStage');
+      const lens = $('loupeLens');
+      const rect = stage.getBoundingClientRect();
+      const cx = Math.max(0, Math.min(1, rx));
+      const cy = Math.max(0, Math.min(1, ry));
+      const zoom = 2.6;
+      const bw = rect.width * zoom;
+      const bh = rect.height * zoom;
+      lens.style.left = (cx * 100) + '%';
+      lens.style.top = (cy * 100) + '%';
+      lens.style.backgroundSize = `${bw}px ${bh}px`;
+      lens.style.backgroundPosition = `${-(cx * bw - 73)}px ${-(cy * bh - 73)}px`;
+    }
+
+    function renderLoupe() {
+      const it = items[loupeIdx];
+      if (!it) return;
+      const strip = $('loupeStrip');
+      strip.innerHTML = '';
+      items.forEach((x, i) => {
+        const c = document.createElement('button');
+        c.type = 'button';
+        c.className = 'loupe-chip' + (i === loupeIdx ? ' is-on' : '');
+        c.textContent = `${x.id} · ${x.provenance.artist.split(' ').slice(-1)[0]}`;
+        c.addEventListener('click', () => { loupeIdx = i; galleryChime(i); renderLoupe(); });
+        strip.appendChild(c);
+      });
+      const src = `./${it.canvas}`;
+      $('loupeImg').src = src;
+      $('loupeImg').alt = it.alt;
+      $('loupeLens').style.backgroundImage = `url("${src}")`;
+      $('pAcc').textContent = `${it.id} · ${it.provenance.institutionShort.toUpperCase()} · ACC. ${it.provenance.accession}`;
+      $('pTitle').textContent = `${it.provenance.artworkTitle} (${it.provenance.date})`;
+      $('pArtist').textContent = `${it.provenance.artist} — ${it.title}`;
+      $('pMeta').textContent = `${it.provenance.medium} · ${it.provenance.institution} · ${it.provenance.license}`;
+      $('pQuote').textContent = it.copy.join(' ');
+      $('pTraits').textContent = `${it.collection} · Original CC0 Noun: ${it.traits.join(' · ')}`;
+      $('pCatalog').href = it.provenance.catalogUrl;
+      $('pSaveNote').href = `./${it.note.path}`;
+      $('pSaveNote').download = `nouns-money-museum-${it.id}-note.png`;
+      requestAnimationFrame(() => setLoupePos(0.5, 0.45));
+    }
+
+    function bindLoupePointer() {
+      const stage = $('loupeStage');
+      let active = false;
+      const move = e => {
+        const rect = stage.getBoundingClientRect();
+        const pt = e.touches ? e.touches[0] : e;
+        setLoupePos((pt.clientX - rect.left) / rect.width, (pt.clientY - rect.top) / rect.height);
+      };
+      stage.addEventListener('pointerdown', e => { active = true; stage.setPointerCapture(e.pointerId); move(e); });
+      stage.addEventListener('pointermove', e => { if (active || e.pointerType === 'mouse') move(e); });
+      stage.addEventListener('pointerup', () => { active = false; });
+    }
+
+    function renderView() {
+      const grid = $('grid');
+      const loupe = $('loupePanel');
+      document.querySelectorAll('.vb-btn').forEach(b => b.classList.toggle('is-on', b.dataset.view === viewMode));
+      if (viewMode === 'loupe') {
+        grid.style.display = 'none';
+        loupe.classList.add('is-on');
+        renderLoupe();
+        return;
+      }
+      loupe.classList.remove('is-on');
+      grid.style.display = '';
+      grid.classList.toggle('is-notes', viewMode === 'notes');
+      grid.innerHTML = '';
+      items.forEach((it, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'card';
+        btn.setAttribute('aria-label', `${it.id} ${it.title}`);
+        const src = viewMode === 'notes' ? `./note-thumb/${it.id}.webp` : `./thumb/${it.id}.webp`;
+        btn.innerHTML = `
+          <div class="thumb-wrap"><img src="${src}" alt="${it.alt.replace(/"/g, '&quot;')}" loading="${idx < 4 ? 'eager' : 'lazy'}" /></div>
+          <div class="meta">
+            <div class="meta-top"><span>${it.id}</span><span>${it.provenance.institutionShort}</span></div>
+            <div class="meta-title">${it.title}</div>
+            <div class="meta-sub">${it.provenance.artist} (${it.provenance.date}) · ${it.collection}</div>
+          </div>`;
+        btn.addEventListener('click', () => { galleryChime(idx); openModal(idx, viewMode); });
+        grid.appendChild(btn);
+      });
+    }
+
+    function updateModal() {
+      const it = items[curIdx];
+      if (!it) return;
+      const isNote = modalMode === 'notes';
+      $('mSlug').textContent = `${it.id} · GALLERY ${String(curIdx + 1).padStart(2, '0')} OF 08`;
+      $('mGal').textContent = `${it.gallery} · ACC. ${it.provenance.accession}`;
+      $('mTitle').textContent = it.title;
+      $('mCol').textContent = `${it.collection} (${it.collectionStatus === 'founding' ? 'founding collection' : 'concept'}) · ${isNote ? '1920 × 960 Admission Note PNG' : '1080 × 1350 Exhibition Poster PNG'}`;
+      $('mCopy').textContent = it.copy.join(' ');
+      $('mProv').innerHTML = `<strong>${it.provenance.artist}</strong>, <em>${it.provenance.artworkTitle}</em> (${it.provenance.date}). ${it.provenance.medium}. ${it.provenance.institution}, Acc. ${it.provenance.accession} (${it.provenance.license}). <a href="${it.provenance.catalogUrl}" target="_blank" rel="noopener">View catalog record ↗</a>`;
+      $('mTraits').textContent = `Original CC0 Noun · ${it.traits.join(' · ')}`;
+      $('mImg').src = isNote ? `./note-thumb/${it.id}.webp` : `./thumb/${it.id}.webp`;
+      $('mImg').alt = it.alt;
+      $('mSave').href = isNote ? `./${it.note.path}` : `./${it.path}`;
+      $('mSave').download = isNote ? `nouns-money-museum-${it.id}-note.png` : `nouns-money-museum-${it.id}.png`;
+      $('mToggle').textContent = isNote ? 'View 4:5 Poster' : 'View 2:1 Admission Note';
+      history.replaceState(null, '', `#${it.id}${isNote ? '-note' : ''}`);
+    }
+
+    function openModal(idx, mode = 'posters') {
+      curIdx = (idx + items.length) % items.length;
+      modalMode = mode === 'notes' ? 'notes' : 'posters';
+      updateModal();
+      const dlg = $('modal');
+      if (!dlg.open) dlg.showModal();
+    }
+
+    document.querySelectorAll('.vb-btn').forEach((b, i) => {
+      b.addEventListener('click', () => {
+        viewMode = b.dataset.view;
+        galleryChime(i + 2);
+        renderView();
+      });
+    });
+
+    $('pOpenPoster').addEventListener('click', () => { galleryChime(loupeIdx); openModal(loupeIdx, 'posters'); });
+    $('mLoupeBtn').addEventListener('click', () => {
+      $('modal').close();
+      loupeIdx = curIdx;
+      viewMode = 'loupe';
+      galleryChime(loupeIdx);
+      renderView();
+      history.replaceState(null, '', `#${items[loupeIdx].id}-loupe`);
+    });
+    $('shuffleBtn').addEventListener('click', () => {
+      if (!items.length) return;
+      const r = Math.floor(Math.random() * items.length);
+      galleryChime(r);
+      if (viewMode === 'loupe') { loupeIdx = r; renderLoupe(); }
+      else openModal(r, viewMode);
+    });
+    $('mClose').addEventListener('click', () => { $('modal').close(); history.replaceState(null, '', location.pathname); });
+    $('modal').addEventListener('click', e => { if (e.target === $('modal')) { $('modal').close(); history.replaceState(null, '', location.pathname); } });
+    $('mPrev').addEventListener('click', () => { curIdx = (curIdx - 1 + items.length) % items.length; galleryChime(curIdx); updateModal(); });
+    $('mNext').addEventListener('click', () => { curIdx = (curIdx + 1) % items.length; galleryChime(curIdx); updateModal(); });
+    $('mToggle').addEventListener('click', () => { modalMode = modalMode === 'notes' ? 'posters' : 'notes'; galleryChime(modalMode === 'notes' ? 5 : 1); updateModal(); });
+    $('mShare').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(location.href); $('mShare').textContent = 'Copied ✓'; setTimeout(() => $('mShare').textContent = 'Copy Link', 1400); } catch (_) {}
+    });
+    window.addEventListener('keydown', e => {
+      if (!$('modal').open) return;
+      if (e.key === 'ArrowLeft') $('mPrev').click();
+      if (e.key === 'ArrowRight') $('mNext').click();
+    });
+
+    bindLoupePointer();
+    fetch('./manifest.json').then(r => r.json()).then(m => {
+      items = m.items || [];
+      const h = location.hash.replace('#', '');
+      if (h.endsWith('-loupe')) {
+        const idx = items.findIndex(x => x.id === h.replace('-loupe', ''));
+        if (idx >= 0) loupeIdx = idx;
+        viewMode = 'loupe';
+        renderView();
+        return;
+      }
+      renderView();
+      if (h) {
+        const isN = h.endsWith('-note');
+        const idx = items.findIndex(x => x.id === h.replace('-note', ''));
+        if (idx >= 0) openModal(idx, isN ? 'notes' : 'posters');
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

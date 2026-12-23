@@ -1,0 +1,394 @@
+{
+  "schema": "pointcast.art-collection/v1",
+  "title": "Nouns Money — The CC0 Wing (Museum Masterpieces)",
+  "url": "https://nouns-money-museum.mhoydich.workers.dev/",
+  "license": "CC0-1.0",
+  "notice": "Art edition · CC0.",
+  "description": "Eight authentic open-access CC0 public-domain museum masterpieces from The Metropolitan Museum of Art and The Cleveland Museum of Art (Monet, Bruegel, Emmoser, Van Gogh, Bosschaert, Fragonard, Friedrich, Turner), each paired with one unique original CC0 whole Noun across all eight Nouns Money collections, with gilded exhibition posters, 2:1 museum admission art notes, and an interactive Curator's Loupe brushwork inspector.",
+  "source": "https://github.com/nounsDAO/nouns-monorepo/blob/ea52c35ddaffec148d05e4688f5ea6e9e76fee2f/packages/nouns-assets/src/image-data.json",
+  "sourceSHA256": "a03f22b7838b35fdf0332617c9b8e2b032eb26cf1632afbefb200fec64c4bc20",
+  "prints": [
+    {
+      "path": "posters.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 1616827,
+      "sha256": "c52335369e3fb263daef6ee1f93e3bf13127e2a71c9f1e87983bb4319a865274"
+    },
+    {
+      "path": "notes.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 1369959,
+      "sha256": "f0b17ee941f6ed61b1fd42bb60f7c039d4f9aa68473ecff712b2eafca96b2260"
+    }
+  ],
+  "items": [
+    {
+      "id": "M01",
+      "title": "Drift with the water lilies.",
+      "collection": "Good for Nothing",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "founding",
+      "gallery": "GALLERY I · IMPRESSIONISM",
+      "path": "art/M01.png",
+      "bytes": 1653529,
+      "sha256": "0bdf172219cdc191c92bd8903082f5cc03e9e5a79bc7de4d6394b10847984468",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M01.webp",
+      "note": {
+        "path": "note/M01.png",
+        "bytes": 1184330,
+        "sha256": "d856624c18f5c43311f0c005d55c50895fbacf4a4d1c6d298e461307a8176f88",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Claude Monet",
+        "artworkTitle": "Water Lilies (Agapanthus)",
+        "date": "c. 1915–26",
+        "medium": "oil on canvas",
+        "institution": "The Cleveland Museum of Art",
+        "institutionShort": "Cleveland Museum of Art",
+        "accession": "1960.81",
+        "catalogUrl": "https://clevelandart.org/art/1960.81",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-teal-light",
+        "accessory-leaf",
+        "head-frog",
+        "glasses-square-blue"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Claude Monet, Water Lilies (Agapanthus) (c. 1915–26), The Cleveland Museum of Art, Accession 1960.81, CC0 Public Domain.",
+      "copy": [
+        "No rush on a pond where sky and petals trade places.",
+        "Every quiet afternoon already belongs to whoever looks."
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Share the noon shade.",
+      "collection": "People Money",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY II · NORTHERN RENAISSANCE",
+      "path": "art/M02.png",
+      "bytes": 1849521,
+      "sha256": "7b073105dd10d5de1a841faf9f8f8ce46ca498508b5ccfe3c0bcf35c4140d483",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M02.webp",
+      "note": {
+        "path": "note/M02.png",
+        "bytes": 1285948,
+        "sha256": "9ebc203715a76ded9df92562cdad3e8aee8af9dad12d9e194df0f2e27925d9f3",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Pieter Bruegel the Elder",
+        "artworkTitle": "The Harvesters",
+        "date": "1565",
+        "medium": "Oil on oak",
+        "institution": "The Metropolitan Museum of Art",
+        "institutionShort": "The Met",
+        "accession": "19.164",
+        "catalogUrl": "https://www.metmuseum.org/art/collection/search/435809",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-gold",
+        "accessory-heart",
+        "head-pie",
+        "glasses-square-honey"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Pieter Bruegel the Elder, The Harvesters (1565), The Metropolitan Museum of Art, Accession 19.164, CC0 Public Domain.",
+      "copy": [
+        "Bread, earthenware jugs, and golden wheat stacked by hand.",
+        "Real wealth is a pear tree big enough for the whole field."
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "Wind the brass heavens.",
+      "collection": "Machine Money",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY III · RENAISSANCE HOROLOGY",
+      "path": "art/M03.png",
+      "bytes": 923863,
+      "sha256": "59cbc85f7415b959066c22c27167167594d42efe20cd65c5a2b87304bf3dec28",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M03.webp",
+      "note": {
+        "path": "note/M03.png",
+        "bytes": 684053,
+        "sha256": "cce1acda14197f7c05b058a4228070c2025135e12ef54d2411a060fde7746d67",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Gerhard Emmoser",
+        "artworkTitle": "Celestial globe with clockwork",
+        "date": "1579",
+        "medium": "Case: partially gilded silver, gilded brass; movement: brass, steel",
+        "institution": "The Metropolitan Museum of Art",
+        "institutionShort": "The Met",
+        "accession": "17.190.636",
+        "catalogUrl": "https://www.metmuseum.org/art/collection/search/193606",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-gold",
+        "accessory-bling-gold-ingot",
+        "head-watch",
+        "glasses-square-black"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Gerhard Emmoser, Celestial globe with clockwork (1579), The Metropolitan Museum of Art, Accession 17.190.636, CC0 Public Domain.",
+      "copy": [
+        "Silver Pegasus bearing engraved constellations on hidden gears.",
+        "A patient clockwork engine turns the night sky in miniature."
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Keep the swirling sky.",
+      "collection": "Not for Sale",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY IV · POST-IMPRESSIONISM",
+      "path": "art/M04.png",
+      "bytes": 2128813,
+      "sha256": "a86bb6b6e560b98dd1cff11ba8d61d5f00e3998d218490ac5edf320a17fb47d0",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M04.webp",
+      "note": {
+        "path": "note/M04.png",
+        "bytes": 1442376,
+        "sha256": "7c9830358044b7525b14803c1c25e64c9145cc092d89bdd0c011b51aff9afd0b",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Vincent van Gogh",
+        "artworkTitle": "Wheat Field with Cypresses",
+        "date": "1889",
+        "medium": "Oil on canvas",
+        "institution": "The Metropolitan Museum of Art",
+        "institutionShort": "The Met",
+        "accession": "1993.132",
+        "catalogUrl": "https://www.metmuseum.org/art/collection/search/436535",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-blue-sky",
+        "accessory-cloud",
+        "head-star-sparkles",
+        "glasses-square-yellow-saturated"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Vincent van Gogh, Wheat Field with Cypresses (1889), The Metropolitan Museum of Art, Accession 1993.132, CC0 Public Domain.",
+      "copy": [
+        "Thick cobalt clouds tumbling above dark Provençal cypresses.",
+        "Some canvases shine too brightly to ever leave the public wall."
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Tulips outlast the coin.",
+      "collection": "Small Change",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY V · DUTCH GOLDEN AGE",
+      "path": "art/M05.png",
+      "bytes": 1501775,
+      "sha256": "0fa09d801b2b5a013a563237dbb2fd511b8a0a3afe1136cedb331d05d21e1f92",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M05.webp",
+      "note": {
+        "path": "note/M05.png",
+        "bytes": 1062273,
+        "sha256": "832c858833d0f170b5c4ea02f7468cdb463d9708fb122ad24082d81d7e088d8b",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Ambrosius Bosschaert",
+        "artworkTitle": "Flowers in a Glass",
+        "date": "1606",
+        "medium": "oil on copper",
+        "institution": "The Cleveland Museum of Art",
+        "institutionShort": "Cleveland Museum of Art",
+        "accession": "1960.108",
+        "catalogUrl": "https://clevelandart.org/art/1960.108",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-darkbrown",
+        "accessory-bling-sparkles",
+        "head-rosebud",
+        "glasses-hip-rose"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Ambrosius Bosschaert, Flowers in a Glass (1606), The Cleveland Museum of Art, Accession 1960.108, CC0 Public Domain.",
+      "copy": [
+        "Striped tulips, a tiny snail, and petals luminous in oil.",
+        "Markets come and go; four centuries later the bouquet still blooms."
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Seal it in your own hand.",
+      "collection": "The Chain Letter",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY VI · EIGHTEENTH-CENTURY FRANCE",
+      "path": "art/M06.png",
+      "bytes": 1712172,
+      "sha256": "d9e7f0ba056a5f8d3eba9ee8c84f3f7c4a52e1aafa766a1565d11bc0dd3ab610",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M06.webp",
+      "note": {
+        "path": "note/M06.png",
+        "bytes": 1143557,
+        "sha256": "32ba335b055393b7aca17f8ee65db9d973a5ceb7ecdd0afea516114bd88c9413",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Jean Honoré Fragonard",
+        "artworkTitle": "The Love Letter",
+        "date": "early 1770s",
+        "medium": "Oil on canvas",
+        "institution": "The Metropolitan Museum of Art",
+        "institutionShort": "The Met",
+        "accession": "49.7.49",
+        "catalogUrl": "https://www.metmuseum.org/art/collection/search/436322",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-peachy-a",
+        "accessory-heart",
+        "head-pencil-tip",
+        "glasses-square-red"
+      ],
+      "background": "#e1d7d5",
+      "alt": "Jean Honoré Fragonard, The Love Letter (early 1770s), The Metropolitan Museum of Art, Accession 49.7.49, CC0 Public Domain.",
+      "copy": [
+        "Warm golden drapes, cut roses, and a folded note held close.",
+        "One honest line passed person to person travels farthest."
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Stand still under the moon.",
+      "collection": "The Offline Club",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY VII · GERMAN ROMANTICISM",
+      "path": "art/M07.png",
+      "bytes": 1519452,
+      "sha256": "dc8739570e70c1877185546d5b779a0b7ad4977fc238341baa51d0a1bdc89300",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M07.webp",
+      "note": {
+        "path": "note/M07.png",
+        "bytes": 1068930,
+        "sha256": "2ab355321da53343bf3975c1ef9d327374462503cfc94db295afa23eea1998c6",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Caspar David Friedrich",
+        "artworkTitle": "Two Men Contemplating the Moon",
+        "date": "ca. 1825–30",
+        "medium": "Oil on canvas",
+        "institution": "The Metropolitan Museum of Art",
+        "institutionShort": "The Met",
+        "accession": "2000.51",
+        "catalogUrl": "https://www.metmuseum.org/art/collection/search/438417",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-grayscale-9",
+        "accessory-moon-block",
+        "head-moon",
+        "glasses-square-grey-light"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Caspar David Friedrich, Two Men Contemplating the Moon (ca. 1825–30), The Metropolitan Museum of Art, Accession 2000.51, CC0 Public Domain.",
+      "copy": [
+        "Two quiet friends beneath ancient oak roots watching one crescent.",
+        "The finest room in the world has no signal and an open sky."
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Paint the horizon gold.",
+      "collection": "Tomorrow Money",
+      "series": "Museum Money — The CC0 Wing",
+      "collectionStatus": "concept",
+      "gallery": "GALLERY VIII · BRITISH ROMANTICISM",
+      "path": "art/M08.png",
+      "bytes": 1616917,
+      "sha256": "6d595209ab5ee31329d8103df6ab59c941c3db8f833aab4002bbf27c5de0d3aa",
+      "width": 1080,
+      "height": 1350,
+      "mediaType": "image/png",
+      "canvas": "canvas/M08.webp",
+      "note": {
+        "path": "note/M08.png",
+        "bytes": 1117440,
+        "sha256": "b524ce69267f4cfcc9a8f4373b2e672188facef9c34080ec87f3301a786274a8",
+        "width": 1920,
+        "height": 960,
+        "mediaType": "image/png"
+      },
+      "provenance": {
+        "artist": "Joseph Mallord William Turner",
+        "artworkTitle": "Venice, from the Porch of Madonna della Salute",
+        "date": "ca. 1835",
+        "medium": "Oil on canvas",
+        "institution": "The Metropolitan Museum of Art",
+        "institutionShort": "The Met",
+        "accession": "99.31",
+        "catalogUrl": "https://www.metmuseum.org/art/collection/search/437853",
+        "license": "CC0 1.0 Public Domain"
+      },
+      "traits": [
+        "body-orange-yellow",
+        "accessory-body-gradient-sunset",
+        "head-sunset",
+        "glasses-square-teal"
+      ],
+      "background": "#d5d7e1",
+      "alt": "Joseph Mallord William Turner, Venice, from the Porch of Madonna della Salute (ca. 1835), The Metropolitan Museum of Art, Accession 99.31, CC0 Public Domain.",
+      "copy": [
+        "Morning mist lifting off turquoise water and sunlit Venetian sails.",
+        "Every tomorrow begins as pure light before the ink dries."
+      ]
+    }
+  ]
+}
